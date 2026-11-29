@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-11-30-1100/01.jpg",
+  "prompt": "a broad ancient Roman street of pale stone at sunrise, crowds in long robes, one barefoot man in a plain dark cloak walking against the flow, seen from behind, wide sky with light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/02.jpg",
+  "prompt": "long bolts of bright red-purple cloth hanging in an ancient market stall in warm morning light, one plain dark cloak folded on a stool beside them, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/03.jpg",
+  "prompt": "bare feet stepping on worn ancient paving stones of a Roman forum, long morning shadows, white columns softly blurred behind",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/04.jpg",
+  "prompt": "a wide ancient Roman forum at golden hour seen from the temple steps, crowds going about their business, a single figure crossing alone, vast sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/05.jpg",
+  "prompt": "a weathered marble statue of a robed Roman man standing alone in a sunlit ruined courtyard, birds overhead, wide blue sky with light clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/06.jpg",
+  "prompt": "an ancient Roman court with a raised stone platform and an empty chair under a high colonnade, shafts of morning light, distant crowd silhouettes",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/07.jpg",
+  "prompt": "a crowd of robed figures on the wide steps of an ancient basilica seen from far away in late afternoon light, long shadows, vast sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/08.jpg",
+  "prompt": "a wide open green field beside an ancient city at golden hour, a few distant young men playing ball, long shadows, tall clouds lit gold",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/09.jpg",
+  "prompt": "a lone figure in a plain cloak seen from behind on a cliff above a sea of clouds at sunrise, cloak moving in the wind, light breaking through",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1100/10.jpg",
+  "prompt": "a wide starry sky over a calm sea with an ancient sailing ship heading toward the dawn on the horizon, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

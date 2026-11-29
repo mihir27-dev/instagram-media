@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-11-30-1400/r01.jpg",
+  "prompt": "an old wooden desk with an open notebook of blank pages under a single warm lamp, deep blue night through a tall window, no text, no writing",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1400/r02.jpg",
+  "prompt": "a vast ancient library with towering shelves and rolling ladders, shafts of moonlight, a small lone figure reading at a long table far away",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1400/r03.jpg",
+  "prompt": "a winding stone staircase climbing a sea cliff at dawn, light breaking through the clouds, waves below, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1400/r04.jpg",
+  "prompt": "a lone climber on a high mountain ridge at sunrise, a vast sea of clouds below, golden light on the snow",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1400/r05.jpg",
+  "prompt": "hundreds of small lanterns glowing on the floor of a vast ancient stone hall, warm light rising to a high vaulted ceiling, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1400/r06.jpg",
+  "prompt": "a lone figure seen from behind writing at a desk by lamplight beside a tall open window, a vast starry sky over mountains outside",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]

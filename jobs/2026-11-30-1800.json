@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-11-30-1800/01.jpg",
+  "prompt": "a long dim university corridor at night with a single old office copying machine glowing under a hanging lamp, polished floor reflecting the light, no people, no text, no signs",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/02.jpg",
+  "prompt": "a grand old stone library hall with tall arched windows at dusk, a short line of silhouetted figures waiting beside a lamp-lit table, warm light",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/03.jpg",
+  "prompt": "three tall arched doorways side by side in an ancient stone wall at twilight, each glowing with warm light, a wide plaza in front, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/04.jpg",
+  "prompt": "two tall stone towers of almost the same height standing side by side on a wide plain at sunset, a much shorter third tower beside them, long shadows, vast sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/05.jpg",
+  "prompt": "a steep mountain road climbing into storm clouds at dusk, a single lantern far up the path, rain in the air, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/06.jpg",
+  "prompt": "a vast ancient amphitheatre at night seen from the top row, a single lamp burning on the empty stage far below, stars above",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/07.jpg",
+  "prompt": "a small wooden boat on a wide misty lake at dawn, the far shore hidden in fog, soft light breaking through",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/08.jpg",
+  "prompt": "a lone figure seen from behind on a cliff edge at sunrise holding a small lantern, a wide sea of clouds below",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-1800/09.jpg",
+  "prompt": "a wide starry sky over a calm sea with a small sailing ship heading toward the dawn on the horizon, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

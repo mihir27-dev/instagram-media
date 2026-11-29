@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-11-30-0800/r01.jpg",
+  "prompt": "a huge ancient wooden ark resting on a green mountain slope under a vast stormy sky with golden light breaking through the clouds, pairs of animals walking up a long wooden ramp, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-0800/r02.jpg",
+  "prompt": "a long line of animal pairs, elephants, giraffes and deer, crossing a wide shallow flooded plain at dawn toward a distant great wooden ship, golden light, vast sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-0800/r03.jpg",
+  "prompt": "an old stone library hall at night with towering wooden shelves and a single warm lamp on a reading desk, deep blue moonlight through tall windows, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-0800/r04.jpg",
+  "prompt": "a vast empty lecture hall of curved wooden benches under tall arched windows with moonlight, a single lamp on the lectern, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-0800/r05.jpg",
+  "prompt": "a brass magnifying glass lying on a large blank sheet of parchment on a wooden desk lit by a single lamp, deep blue night through the window, no text, no writing",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-0800/r06.jpg",
+  "prompt": "a great wooden ark floating on calm water under a clearing dawn sky, a faint rainbow over the sea, birds in flight, wide horizon",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-11-30-2100/r01.jpg",
+  "prompt": "a vast view from high above of an ancient city beside the sea at dawn, countless tiny roofs and streets, ships in the harbour, light breaking through clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-2100/r02.jpg",
+  "prompt": "a single warm lamp-lit window in a small stone room seen from far above at night, the dark rooftops of an ancient town around it, a vast starry sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-2100/r03.jpg",
+  "prompt": "a wide ancient coastline seen from very high above, a storm over one half of the sea and calm golden sunlight over the other, tiny ships on the water",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-2100/r04.jpg",
+  "prompt": "ruins of an ancient city overgrown with grass under a vast starry sky with the Milky Way above, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-2100/r05.jpg",
+  "prompt": "a lone figure in a plain cloak seen from behind standing on a mountaintop above a sea of clouds at sunrise, golden light, endless sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-11-30-2100/r06.jpg",
+  "prompt": "the curve of the earth seen from very high above at dawn, a thin glowing blue atmosphere, clouds and ocean far below",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]
