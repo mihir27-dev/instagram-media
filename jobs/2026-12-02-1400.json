@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-02-1400/r01.jpg",
+  "prompt": "a vast starry night sky over a quiet desert, a lone traveller holding a lantern looking up at the milky way, wide horizon, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-02-1400/r02.jpg",
+  "prompt": "a grand old university reading hall at dusk with long wooden tables and warm green lamps under tall arched windows, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-02-1400/r03.jpg",
+  "prompt": "a lone climber seen from far away reaching for a handhold on a sunlit cliff face high above a wide green valley, light breaking through clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-02-1400/r04.jpg",
+  "prompt": "a long ancient stone stairway winding up a misty mountain toward a temple at sunrise, many small travellers climbing far away, wide golden sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-02-1400/r05.jpg",
+  "prompt": "a lighthouse beam sweeping across a dark sea under a starry sky, a small sailing boat finding its way toward the harbour, calm water, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
