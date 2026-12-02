@@ -41,10 +41,10 @@
  },
  {
   "out": "bg/2026-12-03-0800/r06.jpg",
-  "prompt": "two friends seen from far away laughing on a rooftop at sunset over a big city, warm golden light, wide sky, silhouettes only, no text",
+  "prompt": "a wide rooftop terrace at sunset above a big city, two empty chairs facing the skyline, warm golden light, vast sky with tall clouds, no people, no text, no signs",
   "w": 1024,
   "h": 1024,
-  "seed": 305,
+  "seed": 8224,
   "look": "night"
  }
 ]
