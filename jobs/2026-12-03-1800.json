@@ -1,10 +1,10 @@
 [
  {
   "out": "bg/2026-12-03-1800/01.jpg",
-  "prompt": "a quiet city intersection at dusk after rain, wet asphalt reflecting street lamps, two old cars stopped at an angle, no people, no text, no license plates",
+  "prompt": "a quiet city intersection at dusk after rain, wet asphalt reflecting warm lamp light, two old cars stopped at an angle, plain buildings with blank walls, no signs, no shopfronts, no text, no license plates",
   "w": 1080,
   "h": 1350,
-  "seed": 300,
+  "seed": 8219,
   "look": "night"
  },
  {
@@ -17,10 +17,10 @@
  },
  {
   "out": "bg/2026-12-03-1800/03.jpg",
-  "prompt": "a single old typewriter on a desk under a warm lamp in a dark room, a blank sheet of paper, no readable text",
+  "prompt": "an old typewriter seen from the side on a wooden desk under a warm lamp, a blank sheet of paper, plain unbranded metal body, no logos, no text",
   "w": 1080,
   "h": 1350,
-  "seed": 302,
+  "seed": 8221,
   "look": "night"
  },
  {
@@ -73,10 +73,10 @@
  },
  {
   "out": "bg/2026-12-03-1800/10.jpg",
-  "prompt": "a wide starry sky over a quiet city with warm lit windows and an empty road curving into the distance, full bleed scene, no border, no frame",
+  "prompt": "a wide starry sky over a quiet residential street of dark houses with a few warm lit windows and an empty road curving into the distance, no shops, no signs, no text, full bleed scene, no border, no frame",
   "w": 1080,
   "h": 1350,
-  "seed": 309,
+  "seed": 8228,
   "look": "night"
  }
 ]
