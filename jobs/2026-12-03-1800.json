@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-03-1800/01.jpg",
+  "prompt": "a quiet city intersection at dusk after rain, wet asphalt reflecting street lamps, two old cars stopped at an angle, no people, no text, no license plates",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/02.jpg",
+  "prompt": "a small old lecture room with a film projector beam cutting through the dark toward a glowing screen, rows of wooden seats, seen from the back, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/03.jpg",
+  "prompt": "a single old typewriter on a desk under a warm lamp in a dark room, a blank sheet of paper, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/04.jpg",
+  "prompt": "an empty highway curving through wide desert hills at sunset, long streaks of car light trails, vast orange and purple sky, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/05.jpg",
+  "prompt": "a quiet window at night with rain on the glass and soft city lights beyond, a single lamp inside, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/06.jpg",
+  "prompt": "shards of clear glass glittering on dark wet pavement under a single street lamp, seen close, bokeh lights behind, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/07.jpg",
+  "prompt": "a vast modern library hall with endless shelves and warm light falling across long reading tables, a few distant readers, awe-inspiring scale, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/08.jpg",
+  "prompt": "a lone lighthouse on a rocky coast at dawn, its beam fading as the sky brightens, calm sea, wide sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/09.jpg",
+  "prompt": "two people seen from far behind sitting on a bench overlooking a calm lake at sunrise, talking, soft mist, wide sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1800/10.jpg",
+  "prompt": "a wide starry sky over a quiet city with warm lit windows and an empty road curving into the distance, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

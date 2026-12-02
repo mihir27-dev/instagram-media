@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-12-03-0800/r01.jpg",
+  "prompt": "a vintage robotic arm with brass joints on a workbench in a quiet research laboratory at night, warm desk lamp, rows of glowing instruments, large window onto a starry sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-0800/r02.jpg",
+  "prompt": "a single white feather floating in a shaft of warm light in a vast dark hall with tall arched windows, dust motes glowing, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-0800/r03.jpg",
+  "prompt": "an old brass pocket watch mechanism opened up, gears and springs lit by golden light, deep blue background, no text, no numbers",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-0800/r04.jpg",
+  "prompt": "a vast glowing network of branching blue and gold light like lightning or neurons spreading across a night sky over a calm sea, awe-inspiring, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-0800/r05.jpg",
+  "prompt": "a university research building with warm lit windows on a hill at blue hour, a few small figures walking on a path below, wide sky with first stars, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-0800/r06.jpg",
+  "prompt": "two friends seen from far away laughing on a rooftop at sunset over a big city, warm golden light, wide sky, silhouettes only, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]

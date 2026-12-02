@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-03-1400/r01.jpg",
+  "prompt": "a broad ancient Roman street of pale stone at sunrise, crowds in long robes, one man in a plain dark cloak walking against the flow seen from far behind, wide sky with light breaking through clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1400/r02.jpg",
+  "prompt": "long bolts of bright red-purple cloth hanging in an ancient market stall in warm morning light, one plain dark cloak folded on a stool beside them, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1400/r03.jpg",
+  "prompt": "a wide ancient Roman forum at golden hour seen from temple steps, crowds going about their business, vast sky with tall clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1400/r04.jpg",
+  "prompt": "an ancient Roman court with a raised stone platform and an empty chair under a high colonnade, shafts of morning light, distant crowd silhouettes, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1400/r05.jpg",
+  "prompt": "a lone figure in a plain cloak seen from behind on a cliff above a sea of clouds at sunrise, cloak moving in the wind, light breaking through",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

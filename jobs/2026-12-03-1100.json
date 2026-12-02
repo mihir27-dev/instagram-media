@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-03-1100/01.jpg",
+  "prompt": "a weathered marble statue of a bearded man in a simple cloak, leaning on a walking staff, standing alone on a hillside of ancient ruins at sunrise, vast sky with light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/02.jpg",
+  "prompt": "an ancient hillside city of white stone terraces and columns above a wide green valley at dawn, mist in the valley, warm light, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/03.jpg",
+  "prompt": "a grand Roman palace hall with tall marble columns and long red curtains, shafts of afternoon light across an empty polished floor, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/04.jpg",
+  "prompt": "a simple wooden walking staff leaning against a sunlit stone wall in an old Mediterranean courtyard, olive branches, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/05.jpg",
+  "prompt": "an ancient sailing ship leaving a harbour at dawn under a vast pink and gold sky, a distant coastline with white buildings, calm sea",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/06.jpg",
+  "prompt": "an open-air stone school courtyard by the sea at golden hour, young students in cloaks seated on steps listening, seen from far behind, wide sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/07.jpg",
+  "prompt": "a small clay oil lamp glowing on a plain wooden shelf in a bare stone room, a window open onto a starry night sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/08.jpg",
+  "prompt": "an emperor's campaign tent on a wide plain at night with a single lamp glowing inside, scrolls on a camp table seen through the open flap, vast starry sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/09.jpg",
+  "prompt": "a lone figure in a cloak seen from behind standing on a cliff above a sea of clouds at sunrise, light breaking through, wide sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-1100/10.jpg",
+  "prompt": "a wide starry sky over a quiet ancient harbour town with warm lit windows and boats resting on calm water, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

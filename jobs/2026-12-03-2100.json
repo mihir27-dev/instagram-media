@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-12-03-2100/r01.jpg",
+  "prompt": "an ancient army camp of tents on a wide plain at dusk, a single lamp glowing inside one tent, a writing tablet on a camp table, vast sky with first stars, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-2100/r02.jpg",
+  "prompt": "an old stone villa courtyard with a fig tree, a bench and a small fountain in soft morning light, olive trees, wide pale sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-2100/r03.jpg",
+  "prompt": "a lone hooded figure seen from behind climbing a long stone stairway up a mountain at dawn, mist below, light breaking through clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-2100/r04.jpg",
+  "prompt": "a straight ancient Roman road running across a vast plain toward distant mountains at sunrise, a lone traveller far ahead, golden sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-2100/r05.jpg",
+  "prompt": "a ruined marble temple on a hilltop under a vast golden sky at sunset, birds in flight, light breaking through clouds, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-03-2100/r06.jpg",
+  "prompt": "a simple wooden writing desk with a blank scroll, a reed pen and a single oil lamp beside an open window onto a starry sky over a quiet town, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]
