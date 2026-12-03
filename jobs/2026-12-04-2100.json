@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-12-04-2100/r01.jpg",
+  "prompt": "an ancient Greek harbour town on a rocky island at sunrise, white stone houses climbing a hill, warships with furled sails in the bay, vast sky with light breaking through clouds, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-04-2100/r02.jpg",
+  "prompt": "a sunlit ancient stone room with a high window, a simple couch with blankets, scrolls on a low table, a small crowd of figures in long cloaks standing respectfully at the doorway seen from behind, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-04-2100/r03.jpg",
+  "prompt": "a wide ancient colonnaded hall full of listeners in cloaks seen from behind, warm golden light streaming between tall columns, an old man reclining on a couch at the far end, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-04-2100/r04.jpg",
+  "prompt": "storm clouds breaking over a dark sea beside an ancient lighthouse on a rocky headland, lightning far away, shafts of sunlight through the clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-04-2100/r05.jpg",
+  "prompt": "a weathered marble statue of a bearded ancient philosopher standing calm in a ruined courtyard as rain clears, sunlight breaking through, wide sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-04-2100/r06.jpg",
+  "prompt": "an ancient Greek island harbour at golden hour seen from a hill, calm sea, sailing ships, a lone cloaked figure seen from behind looking out, vast glowing sky",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]
