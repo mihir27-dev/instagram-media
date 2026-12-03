@@ -9,10 +9,10 @@
  },
  {
   "out": "bg/2026-12-04-2100/r02.jpg",
-  "prompt": "a sunlit ancient stone room with a high window, a simple couch with blankets, scrolls on a low table, a small crowd of figures in long cloaks standing respectfully at the doorway seen from behind, no faces, no text",
+  "prompt": "a simple ancient Greek stone room with whitewashed walls, a low wooden couch with woollen blankets, clay oil lamps and rolled scrolls on a low table, sunlight through a small square window, no people, no text",
   "w": 1024,
   "h": 1024,
-  "seed": 301,
+  "seed": 341,
   "look": "night"
  },
  {
@@ -25,10 +25,10 @@
  },
  {
   "out": "bg/2026-12-04-2100/r04.jpg",
-  "prompt": "storm clouds breaking over a dark sea beside an ancient lighthouse on a rocky headland, lightning far away, shafts of sunlight through the clouds",
+  "prompt": "storm clouds breaking over a dark sea beside a rocky headland crowned with ancient Greek stone columns, waves crashing, shafts of sunlight through the clouds, no buildings of modern times",
   "w": 1024,
   "h": 1024,
-  "seed": 303,
+  "seed": 343,
   "look": "night"
  },
  {
