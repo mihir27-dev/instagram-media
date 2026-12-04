@@ -1,50 +1,18 @@
 [
  {
-  "out": "bg/2026-12-05-0800/r01.jpg",
-  "prompt": "an old stone university campus at dusk in autumn, tall trees, lamplit paths, students in long coats walking away in the distance, wide glowing sky, no text, no faces",
-  "w": 1024,
-  "h": 1024,
-  "seed": 300,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-05-0800/r02.jpg",
-  "prompt": "a long stone path between old college buildings with arched windows, a single figure in a coat walking fast seen from behind, fallen leaves, warm lamplight, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 301,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-05-0800/r03.jpg",
-  "prompt": "an old wall clock on a stone tower above a quiet campus courtyard at twilight, clouds lit gold by the setting sun, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 302,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-05-0800/r04.jpg",
-  "prompt": "a narrow old brick alley at dusk with a deep stone doorway, a coat and a battered hat lying on the doorstep, soft light falling from above, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 303,
-  "look": "night"
- },
- {
   "out": "bg/2026-12-05-0800/r05.jpg",
-  "prompt": "a crowd of people in winter coats crossing a wide city street at dusk seen from above, motion and streetlights, vast sky, no faces, no text",
+  "prompt": "a wide crowded pavement in an old city at dusk seen from above and behind, people in winter coats walking fast, motion blur, plain stone walls, no shops, no signs, no lettering, no text",
   "w": 1024,
   "h": 1024,
-  "seed": 304,
+  "seed": 804,
   "look": "night"
  },
  {
   "out": "bg/2026-12-05-0800/r06.jpg",
-  "prompt": "a lone figure in a coat kneeling to help someone sitting on stone steps at golden hour, seen from far behind, light breaking through clouds, no faces, no text",
+  "prompt": "two small figures on wide old stone steps at golden hour seen from far away, one crouching beside the other and offering a hand, light breaking through clouds over a campus, no faces, no text",
   "w": 1024,
   "h": 1024,
-  "seed": 305,
+  "seed": 805,
   "look": "night"
  }
 ]
