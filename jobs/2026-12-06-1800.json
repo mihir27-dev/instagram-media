@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-06-1800/01.jpg",
+  "prompt": "a wet city street at night seen from a high window, blurred car lights streaking through the rain, old stone buildings, no signs, no lettering, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/02.jpg",
+  "prompt": "a rain-soaked crossroads at night under old street lamps, a single car's red tail lights disappearing into the mist, no signs, no lettering, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/03.jpg",
+  "prompt": "a vast city seen from a hill at night with thousands of tiny moving car lights along the avenues, a wide starry sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/04.jpg",
+  "prompt": "a lone figure in a long coat seen from behind standing under a street lamp on a rainy night, looking down an empty avenue, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/05.jpg",
+  "prompt": "a stone courtroom hall at night lit by tall arched windows and moonlight, rows of empty wooden benches, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/06.jpg",
+  "prompt": "an old lecture hall at dusk seen from the back, rows of tiny distant figures facing a glowing window, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/07.jpg",
+  "prompt": "an aerial view of a rainy night city grid with a few blue lights scattered among many green lights along the streets, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/08.jpg",
+  "prompt": "a lighthouse beam sweeping across a stormy sea at night, ships far away, light breaking through clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/09.jpg",
+  "prompt": "a lone figure seen from behind on a hill at dawn looking over a vast valley of scattered houses with warm lights, a wide glowing sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1800/10.jpg",
+  "prompt": "a wide starry sky over a quiet sleeping city with a few lit windows, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

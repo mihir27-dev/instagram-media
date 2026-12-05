@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-06-1100/01.jpg",
+  "prompt": "a lone hooded figure climbing a snowy mountain ridge at dawn under a vast sky, light breaking through clouds, seen from far behind",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/02.jpg",
+  "prompt": "a weathered marble statue of a bearded Roman philosopher on a rocky Aegean island at sunset, waves breaking below, a wide glowing sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/03.jpg",
+  "prompt": "an ancient open-air stone courtyard with columns at dawn, long shadows, a few tiny distant figures exercising, no faces",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/04.jpg",
+  "prompt": "a traveller in a cloak seen from far behind crossing a wind-swept plain of red rock under a blazing sky, heat haze",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/05.jpg",
+  "prompt": "a warrior in a simple cloak standing on an ancient stone wall in falling snow at dawn, seen from behind, mountains beyond",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/06.jpg",
+  "prompt": "a small stone hut glowing with one lamp high on a mountain in a storm, lightning far away over a vast valley",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/07.jpg",
+  "prompt": "a long ancient stone staircase climbing a green cliff above the sea at sunrise, a lone figure far below starting up",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/08.jpg",
+  "prompt": "a ship with full sails heading into a dark sea toward light breaking through storm clouds, seen from far away",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/09.jpg",
+  "prompt": "a lone figure seen from behind on a cliff edge at dawn looking out over a vast sea of clouds, warm light",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-1100/10.jpg",
+  "prompt": "a wide starry sky over quiet mountains with one small campfire glowing far below, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

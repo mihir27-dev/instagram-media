@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-06-0800/r01.jpg",
+  "prompt": "a wide old European city street at dawn in the 1920s, tall stone buildings and tram lines, a lone figure in a long coat walking far away, golden light breaking through clouds, no signs, no lettering, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-0800/r02.jpg",
+  "prompt": "a wooden worktable in an old 1920s laboratory lit by a tall window, small clay figures, half-built cardboard boxes and scattered puzzle pieces, dust in sunbeams, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-0800/r03.jpg",
+  "prompt": "a vast old university reading hall at dusk with rows of desks under green lamps and stacks of papers, huge arched windows with a glowing sky, tiny distant figures, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-0800/r04.jpg",
+  "prompt": "a lone figure seen from far behind walking back up a winding mountain path toward a half-built stone tower at sunrise, light breaking through clouds, wide sky, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-06-0800/r05.jpg",
+  "prompt": "a wooden desk by a tall window at dusk with an open notebook of blank pages and a pen resting across it, a wide city of warm lights and a glowing sky beyond, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
