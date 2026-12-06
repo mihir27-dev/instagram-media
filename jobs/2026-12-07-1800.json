@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-07-1800/01.jpg",
+  "prompt": "a wide ancient library hall at dusk with tall shelves and arched windows, a single reading desk with an oil lamp far below, vast ceiling lost in shadow, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/02.jpg",
+  "prompt": "a young man seen from behind at a desk by a window late at night surrounded by stacks of books, one lamp, a city of distant lights outside, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/03.jpg",
+  "prompt": "a long stone staircase climbing a mountainside in stages with wide landings, morning mist, light breaking through clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/04.jpg",
+  "prompt": "a vast crowd of tiny figures seen from high above crossing a wide stone plaza at dawn, long shadows, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/05.jpg",
+  "prompt": "a winding river seen from a mountain top running towards a distant sea at sunrise, wide golden sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/06.jpg",
+  "prompt": "a small stone bridge over a stream in a quiet valley at morning, mist rising, a lone path continuing beyond it, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/07.jpg",
+  "prompt": "a long road crossing a vast plain towards far mountains under a huge sky of tall clouds, a lone cloaked traveller small in the distance seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/08.jpg",
+  "prompt": "a weathered marble statue on a hill above ancient ruins at sunrise, light breaking through clouds, birds far off, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/09.jpg",
+  "prompt": "a lone climber seen from behind resting on a ledge halfway up a great cliff, a wide valley and sunrise below, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1800/10.jpg",
+  "prompt": "a wide starry sky over a quiet hillside with one lit window in a small stone house, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

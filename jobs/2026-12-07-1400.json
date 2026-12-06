@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-07-1400/r01.jpg",
+  "prompt": "three tall ancient wooden doors side by side in a vast stone hall, shafts of golden light from high windows, vaulted ceiling, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1400/r02.jpg",
+  "prompt": "one tall wooden door standing open in a great stone hall, a white goat standing calmly in a beam of light in the doorway, two other doors closed, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1400/r03.jpg",
+  "prompt": "a crowd of small distant figures seen from far behind in a vast candlelit hall, all facing three tall closed doors, warm light from high windows, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1400/r04.jpg",
+  "prompt": "two tall closed doors with bright light glowing around their edges in a long dark stone corridor, a third door open on a dim empty room, dramatic light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-07-1400/r05.jpg",
+  "prompt": "a tall door thrown open onto a wide sunrise over mountains, a lone cloaked figure seen from behind stepping through, golden light pouring in, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
