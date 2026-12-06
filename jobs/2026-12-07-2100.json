@@ -1,42 +1,10 @@
 [
  {
   "out": "bg/2026-12-07-2100/r01.jpg",
-  "prompt": "the wide marble steps of an ancient Roman senate house at dawn, tall bronze doors, small distant robed figures, a wide sky with light breaking through clouds, no text",
+  "prompt": "tall bronze doors of an ancient Roman senate house seen from the foot of wide marble steps at dawn, plain smooth marble walls, small distant robed figures, wide sky with light breaking through clouds, no inscriptions, no lettering, no text",
   "w": 1024,
   "h": 1024,
-  "seed": 300,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-07-2100/r02.jpg",
-  "prompt": "a vast marble palace hall with tall columns and a distant empty throne lit by shafts of light, one robed figure standing far off seen from behind, no faces, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 301,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-07-2100/r03.jpg",
-  "prompt": "an ancient Roman senate chamber seen from high above, curved rows of marble benches with many small robed figures, warm light through high windows, no faces, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 302,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-07-2100/r04.jpg",
-  "prompt": "a lone robed figure seen from behind walking down wide marble steps towards a vast ancient city at golden hour, long shadows, huge sky of tall clouds, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 303,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-07-2100/r05.jpg",
-  "prompt": "a weathered marble statue of an unnamed Roman in a toga on a hill above ruins, sunrise sky with tall clouds, birds in the distance, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 304,
+  "seed": 871,
   "look": "night"
  }
 ]
