@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-08-2100/r01.jpg",
+  "prompt": "a vast crowd of tiny distant figures gathered on a grassy hillside at dusk seen from far above, hundreds of lanterns glowing, huge open sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-08-2100/r02.jpg",
+  "prompt": "a troop of monkeys silhouetted on the branches of a huge ancient tree against a wide golden sunset sky, painterly, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-08-2100/r03.jpg",
+  "prompt": "an ancient village of small stone houses in a misty valley at dawn, thin smoke rising from chimneys, light breaking over the mountains, wide view, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-08-2100/r04.jpg",
+  "prompt": "a wide night sky full of scattered stars of many sizes over a dark open plain, the milky way arching overhead, a lone traveller tiny on the horizon, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-08-2100/r05.jpg",
+  "prompt": "a few figures seen from behind sitting together around a campfire on a cliff edge under a vast starry sky, warm firelight, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
