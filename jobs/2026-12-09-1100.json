@@ -4,7 +4,7 @@
   "prompt": "a lone hooded figure on a high cliff edge looking back at a long winding road far below, vast sky at dusk with light breaking through clouds, seen from behind",
   "w": 1080,
   "h": 1350,
-  "seed": 300,
+  "seed": 400,
   "look": "night"
  },
  {
@@ -12,7 +12,7 @@
   "prompt": "a young man seen from behind on a rooftop at night looking out over a wide city of lights under a huge starry sky",
   "w": 1080,
   "h": 1350,
-  "seed": 301,
+  "seed": 401,
   "look": "night"
  },
  {
@@ -20,7 +20,7 @@
   "prompt": "a weathered marble statue of a thinker half in shadow in a ruined colonnade, shafts of light breaking through clouds",
   "w": 1080,
   "h": 1350,
-  "seed": 302,
+  "seed": 402,
   "look": "night"
  },
  {
@@ -28,7 +28,7 @@
   "prompt": "a wide plain at dawn with a long straight road leading to distant mountains, a few tiny travellers walking, an enormous sky",
   "w": 1080,
   "h": 1350,
-  "seed": 303,
+  "seed": 403,
   "look": "night"
  },
  {
@@ -36,7 +36,7 @@
   "prompt": "a lone figure climbing a long stone staircase cut into a mountainside at dusk, clouds drifting below",
   "w": 1080,
   "h": 1350,
-  "seed": 304,
+  "seed": 404,
   "look": "night"
  },
  {
@@ -44,7 +44,7 @@
   "prompt": "a lone figure on an old stone bridge looking back at a distant city in the fog, warm lamplight, seen from behind",
   "w": 1080,
   "h": 1350,
-  "seed": 305,
+  "seed": 405,
   "look": "night"
  },
  {
@@ -52,7 +52,7 @@
   "prompt": "a vast ancient hall of stone shelves holding rolled scrolls, shafts of light from high windows, tiny figures far below",
   "w": 1080,
   "h": 1350,
-  "seed": 306,
+  "seed": 406,
   "look": "night"
  },
  {
@@ -60,7 +60,7 @@
   "prompt": "a single oil lamp glowing on a stone ledge beside a sealed clay jar, night sky full of stars through an arched window",
   "w": 1080,
   "h": 1350,
-  "seed": 307,
+  "seed": 407,
   "look": "night"
  },
  {
@@ -68,7 +68,7 @@
   "prompt": "a wide starry sky over a quiet ancient town with many warm lit windows, full bleed scene, no border, no frame",
   "w": 1080,
   "h": 1350,
-  "seed": 308,
+  "seed": 408,
   "look": "night"
  }
 ]
