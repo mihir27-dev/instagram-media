@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-10-1100/01.jpg",
+  "prompt": "a vast ancient Greek city at dawn seen from a hill, marble colonnades and terracotta roofs, light breaking through clouds over the sea, tiny distant figures in the streets, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/02.jpg",
+  "prompt": "a long painted stone colonnade in ancient Athens at sunrise, warm light falling between the columns, a few robed figures far away, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/03.jpg",
+  "prompt": "an enormous ancient bronze chain stretching across a wide misty valley toward a bright horizon, epic scale, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/04.jpg",
+  "prompt": "an ancient Greek courtyard at dusk lit by a single oil lamp, an open wooden chest and a spilled pile of coins on stone steps, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/05.jpg",
+  "prompt": "a weathered marble statue of a robed ancient philosopher standing in a ruined courtyard under a dramatic sky with light breaking through clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/06.jpg",
+  "prompt": "a lone hooded figure standing on a cliff edge above a stormy sea at sunset, a shaft of golden light breaking through dark clouds, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/07.jpg",
+  "prompt": "a tall stone staircase climbing a mountainside toward a bright sunrise, a small figure halfway up seen from behind, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/08.jpg",
+  "prompt": "ancient ruins of a Greek temple at twilight, broken columns against a wide sky full of first stars, a single lamp glowing on a stone, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/09.jpg",
+  "prompt": "a young man seen from behind standing at a window at night looking over a quiet city with a few warm lit windows, a single lamp beside him, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-10-1100/10.jpg",
+  "prompt": "a wide starry sky over a calm sea and an ancient lighthouse with a warm flame at its top, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
