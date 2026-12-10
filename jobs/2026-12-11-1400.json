@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-11-1400/r01.jpg",
+  "prompt": "a vast Roman legion camp on a wide plain at dusk, rows of tents and campfires stretching to the horizon, dramatic sky with light breaking through storm clouds, figures tiny in the distance, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-11-1400/r02.jpg",
+  "prompt": "a lone rider on horseback crossing an empty desert road toward a distant Roman city at sunrise, long shadows, wide golden sky, seen from far away, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-11-1400/r03.jpg",
+  "prompt": "an open wooden chest of rolled papyrus scrolls and sealed letters on a stone table inside a Roman campaign tent, a small fire in a bronze brazier beside it, warm lamplight, no people, no writing visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-11-1400/r04.jpg",
+  "prompt": "a tall figure in a plain military cloak seen from behind at the edge of a Roman camp, looking out over a misty river valley at dawn, face not visible, soft light breaking through clouds",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-11-1400/r05.jpg",
+  "prompt": "a weathered marble statue of a bearded Roman in a toga standing alone on a hill above a sea of clouds at sunrise, wide sky, rays of light, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
