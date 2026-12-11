@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-12-1100/01.jpg",
+  "prompt": "an ancient Roman city on a river seen from a distant hill at dawn, a wide sky with light breaking through clouds, a thin trail of smoke far away",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/02.jpg",
+  "prompt": "glowing embers drifting over the silhouette of an ancient city at night, a vast starry sky above, seen from far away, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/03.jpg",
+  "prompt": "a lone hooded traveller standing on a road at dawn looking at the ruins of a great stone gate, wide sky, light breaking through",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/04.jpg",
+  "prompt": "an ancient ship with a square sail heading out to sea under a dramatic sky, a storm far on the horizon and sunlight on the water",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/05.jpg",
+  "prompt": "a young man seen from behind sitting on a rooftop at dusk looking at a glowing distant city skyline, warm light, no face visible",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/06.jpg",
+  "prompt": "a long empty stone staircase climbing a mountainside into the clouds at sunrise, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/07.jpg",
+  "prompt": "a climber seen from far behind reaching a ledge on a huge cliff face, morning light flooding the valley below",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/08.jpg",
+  "prompt": "a narrow mountain path with a large fallen boulder across it, a bright summit visible beyond, wide sky at dawn, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/09.jpg",
+  "prompt": "a single oil lamp burning on a wooden desk beside an open notebook by a window, the first light of dawn outside",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-12-1100/10.jpg",
+  "prompt": "a wide view of a rebuilt ancient city by a river at sunrise, calm water, birds in a vast golden sky, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
