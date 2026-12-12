@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-13-2100/r01.jpg",
+  "prompt": "a wide old university quadrangle with sandstone arches and palm trees at dusk, warm lamps glowing, enormous sky, tiny figures walking far away, no text, no signs",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-2100/r02.jpg",
+  "prompt": "a long wooden table in a quiet hall lit by a single shaft of light, rows of plain wooden spools on a tray and a board of square wooden pegs, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-2100/r03.jpg",
+  "prompt": "a single plain silver coin glowing on a stone window ledge beside an oil lamp, a vast starry sky over a quiet town beyond, no text, no symbols",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-2100/r04.jpg",
+  "prompt": "a lone figure seen from behind on a high stone bridge between two cliffs at sunrise, light breaking through clouds, wide valley below, face not visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-2100/r05.jpg",
+  "prompt": "dozens of small lit observatory domes spread across distant mountain ridges under a vast starry sky with the Milky Way, seen from far away, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

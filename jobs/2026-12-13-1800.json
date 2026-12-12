@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-13-1800/01.jpg",
+  "prompt": "a weathered marble statue of a bearded ancient philosopher on a cliff above a stormy sea, shafts of light breaking through the clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/02.jpg",
+  "prompt": "the ruins of an ancient Greek colonnade at sunrise, long shadows across the stones, wide golden sky, a few tiny figures walking",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/03.jpg",
+  "prompt": "a lone hooded figure on a mountain summit at night raising one hand toward a vast sky full of stars, seen from behind",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/04.jpg",
+  "prompt": "a lone traveller walking along a long road beside a wide river toward distant mountains at dawn, seen from behind, light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/05.jpg",
+  "prompt": "an ancient Roman study by an open arched window, an oil lamp and a rolled scroll on a wooden table, the sea at dusk beyond, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/06.jpg",
+  "prompt": "a great river carrying a small wooden boat through a wide canyon at golden hour, light breaking through clouds, no people visible",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/07.jpg",
+  "prompt": "two stone roads parting into mist at the foot of an enormous mountain under a dramatic sky at dawn",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/08.jpg",
+  "prompt": "a lone figure walking across a vast golden plain with the wind behind them, cloak flowing forward, an enormous sky with light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1800/09.jpg",
+  "prompt": "a wide starry sky over an ancient harbour town with warm lit windows, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

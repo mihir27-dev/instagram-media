@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-13-1100/01.jpg",
+  "prompt": "a vast ancient night market stretching into the distance, countless lantern-lit stalls, tiny figures, enormous starry sky, seen from a hill, no text, no signs",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/02.jpg",
+  "prompt": "a lone traveller seen from behind standing where many stone paths spread out across a wide green valley at sunrise, light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/03.jpg",
+  "prompt": "a long wooden table in an old market hall lit by a shaft of light, rows of small glass jars glowing amber and red, no labels, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/04.jpg",
+  "prompt": "a crowd of tiny figures gathering around one glowing lantern-lit stall in a vast night market square, seen from far above, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/05.jpg",
+  "prompt": "a single small glass jar of amber preserve on a stone window ledge, warm lamp light, vast starry sky through an arched window, no label, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/06.jpg",
+  "prompt": "dozens of tiny climbers on many different routes up a huge mountain face at dawn, wide sky, seen from far away",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/07.jpg",
+  "prompt": "a lone hooded figure on a high cliff looking over a maze of canyons and rivers splitting in many directions, dramatic sky with light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/08.jpg",
+  "prompt": "a lone figure seen from behind holding a single lantern on a path through a vast field at dusk, three bright stars in the sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-13-1100/09.jpg",
+  "prompt": "a wide starry sky over a quiet harbour town with warm lit windows and ships at anchor, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]
