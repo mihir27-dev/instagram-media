@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-14-1400/r01.jpg",
+  "prompt": "a grand old theatre building at night seen from across a quiet street, warm glowing entrance and tall arched windows, a wide starry sky above, no signs, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1400/r02.jpg",
+  "prompt": "a fan of plain blank paper tickets on a polished wooden counter under a single warm lamp, soft shadows, no printing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1400/r03.jpg",
+  "prompt": "rows of red velvet theatre seats seen from a high balcony toward a softly lit empty stage with heavy curtains, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1400/r04.jpg",
+  "prompt": "a lone figure seen from behind carrying a heavy pack up a long stone staircase toward a bright sky, face not visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1400/r05.jpg",
+  "prompt": "a figure seen from behind stepping out of a theatre door into a wide moonlit city square, light rain glistening on the stones, face not visible, no signs",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-14-2100/r01.jpg",
+  "prompt": "an ancient Roman villa on a hillside above the sea at dusk, warm lamplight in the windows, a vast sky with the first stars, no people visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-2100/r02.jpg",
+  "prompt": "a long Roman dining room lit by oil lamps, a low table with bread and cups, an open doorway onto the night, figures only as distant silhouettes, no faces",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-2100/r03.jpg",
+  "prompt": "a pair of blank wax writing tablets and a bronze stylus on a marble table beside an oil lamp, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-2100/r04.jpg",
+  "prompt": "a small group of cloaked friends seen from behind standing together on a terrace looking out over a wide golden valley at sunset, faces not visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-2100/r05.jpg",
+  "prompt": "a long ancient road lined with cypress trees stretching toward a vast sunrise, light breaking through clouds, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

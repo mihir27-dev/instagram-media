@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-14-1800/01.jpg",
+  "prompt": "an enormous eye-shaped opening in a cliff of pale rock framing a vast starry sky over a desert at night, tiny figure standing below, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/02.jpg",
+  "prompt": "a calm dark night sky over a still lake with faint stars reflected, very simple and empty composition, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/03.jpg",
+  "prompt": "a great river flowing out of a dark cave mouth into a wide sunlit valley, light breaking through clouds, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/04.jpg",
+  "prompt": "a lone figure in a hooded cloak standing in a vast ruined hall with patterned stone walls, seen from far away, soft light through a broken roof, face not visible",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/05.jpg",
+  "prompt": "a seventeenth-century scholar's study by candlelight with brass instruments, lenses and a globe on a wooden desk, a tall window showing the night sky, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/06.jpg",
+  "prompt": "two lighthouses on opposite headlands sweeping their beams across a wide dark sea under a starry sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/07.jpg",
+  "prompt": "a vast field of red poppies stretching to the horizon under a pale dawn sky, light breaking through clouds",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/08.jpg",
+  "prompt": "fine falling snow over a dark pine forest at night, a soft glow on the horizon, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/09.jpg",
+  "prompt": "a lone figure seen from behind on a high ridge watching dawn light spill across a huge valley of mist, face not visible",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1800/10.jpg",
+  "prompt": "a wide starry sky over a quiet mountain village with warm lit windows, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

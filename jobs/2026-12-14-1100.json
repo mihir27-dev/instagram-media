@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-14-1100/01.jpg",
+  "prompt": "a weathered marble statue of a generic bearded Roman in a cloak on a hill above a vast army camp at dawn, mist in the valley, light breaking through clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/02.jpg",
+  "prompt": "a Roman military camp of tents along a wide river at first light, campfire smoke rising, a vast pale sky, tiny distant figures",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/03.jpg",
+  "prompt": "a lone hooded figure seen from behind on an ancient city wall at sunrise, looking down at a crowded street waking up, warm light",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/04.jpg",
+  "prompt": "a wide ancient marketplace in the morning with many tiny figures, long shadows between stone columns, a golden sky",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/05.jpg",
+  "prompt": "a lone climber seen from behind on a rocky ridge above a sea of clouds, a storm passing far below, light breaking through",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/06.jpg",
+  "prompt": "two travellers seen from behind helping each other across a rope bridge over a deep canyon at sunrise, faces not visible",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/07.jpg",
+  "prompt": "a single oil lamp on a wooden table by an open window before dawn, a wide sky turning pale over hills, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/08.jpg",
+  "prompt": "a great stone staircase climbing a mountain toward a bright sky, a small figure halfway up seen from behind",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-14-1100/09.jpg",
+  "prompt": "a wide starry sky fading into dawn over an ancient harbour town with warm lit windows, full bleed scene, no border, no frame",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]
