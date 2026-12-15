@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-16-1400/r01.jpg",
+  "prompt": "the atrium of a wealthy ancient Roman house at dusk, tall marble columns, a shallow pool reflecting an orange and violet sky, warm oil lamps, two small robed figures far away seen from behind, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-16-1400/r02.jpg",
+  "prompt": "a lone man in a plain wool tunic seen from behind, sitting calmly on wide stone steps of an ancient Roman street at twilight, a wooden walking staff resting beside him, long shadows, warm light from a doorway, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-16-1400/r03.jpg",
+  "prompt": "rolled papyrus scrolls and a small clay oil lamp on a wooden table in a quiet ancient library, soft light through a high window, dust in the air, no people, no writing visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-16-1400/r04.jpg",
+  "prompt": "an old teacher with a walking staff seen from far behind on a grassy hill above an ancient Greek harbour town by a calm sea at sunrise, a few students sitting on the grass in the distance, wide sky, light breaking through clouds, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-16-1400/r05.jpg",
+  "prompt": "a weathered marble statue of a seated bearded philosopher on a cliff above a wide calm sea at sunrise, rays of light through parting clouds, vast sky, seen from a distance, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
