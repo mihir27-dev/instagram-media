@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-17-1100/01.jpg",
+  "prompt": "a vast night sky full of stars over a wide calm sea, a small lone sailing ship with one warm lantern far out on the water, awe-inspiring scale, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/02.jpg",
+  "prompt": "a busy old city square at dusk seen from above, many small figures crossing in different directions, warm street lamps, no signs, no shopfronts, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/03.jpg",
+  "prompt": "a young man seen from behind standing at a tall window at night, looking out over a wide glittering city, soft lamp light inside, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/04.jpg",
+  "prompt": "storm clouds rolling over a wide golden wheat field with a single path running through it, light breaking through the clouds in the distance, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/05.jpg",
+  "prompt": "a weathered marble statue of a seated thinker in an overgrown ancient courtyard at dawn, ivy on broken columns, soft golden light, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/06.jpg",
+  "prompt": "a long stone staircase climbing a misty mountainside toward a bright opening in the clouds, a lone hooded climber halfway up, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/07.jpg",
+  "prompt": "a single warm lamp on a wooden desk by an open window, beyond it a wide night sky with drifting clouds and a bright moon, an open notebook with blank pages, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/08.jpg",
+  "prompt": "a lone climber standing on a cliff edge at sunrise, looking at a single path winding down into a wide green valley, light breaking through mist, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1100/09.jpg",
+  "prompt": "a wide starry sky over a quiet hillside with one small stone hut with a warm lit window and a path curving into the distance, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

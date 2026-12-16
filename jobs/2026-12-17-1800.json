@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-17-1800/01.jpg",
+  "prompt": "an old lecture theatre with a single projector beam cutting through the dark toward a glowing blank screen, rows of empty wooden seats, seen from the back, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/02.jpg",
+  "prompt": "a weathered marble statue of a bearded ancient philosopher standing in a ruined colonnade at sunrise, broken columns, wide pale sky, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/03.jpg",
+  "prompt": "ancient scrolls and broken clay tablets on a stone ledge in a ruined library, a shaft of morning light falling across them, dust in the air, blank scrolls, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/04.jpg",
+  "prompt": "a dark room seen from behind a row of seated silhouettes facing a softly glowing blank screen, cool blue light, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/05.jpg",
+  "prompt": "a calm frozen lake under a stormy sky, cracks spreading across the ice, dark clouds churning above, wide landscape, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/06.jpg",
+  "prompt": "a warrior in simple armour standing calmly on a hilltop as storm clouds part behind him and sunlight breaks through, seen from a distance, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/07.jpg",
+  "prompt": "a lone hooded figure standing at the top of a long stone stairway looking out over a vast valley at dawn, light spreading across the land, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/08.jpg",
+  "prompt": "a lighthouse on a rocky headland at dusk, its beam reaching over a wide grey sea, calm water, clouds lit from below, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/09.jpg",
+  "prompt": "a single lamp glowing on a stone windowsill of an old tower, beyond it a wide night sky with a bright moon over mountains, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-17-1800/10.jpg",
+  "prompt": "a wide starry sky over ancient ruins on a hill, a few broken columns silhouetted, the milky way overhead, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
