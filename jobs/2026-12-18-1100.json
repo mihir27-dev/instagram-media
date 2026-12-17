@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-18-1100/01.jpg",
+  "prompt": "a vast starry night sky over a calm sea, one very bright star low on the horizon, a tiny ancient sailing ship far away, wide and awe-inspiring, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/02.jpg",
+  "prompt": "an ancient Greek harbour city on a sunlit island, white stone buildings and colonnades climbing a hill above a blue bay, ships at anchor, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/03.jpg",
+  "prompt": "a lone robed figure seen from far behind on a rocky shore at night, looking up at one brilliant star just above the sea horizon, deep blue sky full of stars, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/04.jpg",
+  "prompt": "a wide view from high above of an ancient sea with two distant coastlines and a single ship sailing between them at sunrise, curved horizon, light breaking through clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/05.jpg",
+  "prompt": "a weathered bronze astronomical instrument with rings standing on a stone terrace at dusk, a wide sky fading from orange to violet, the first stars appearing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/06.jpg",
+  "prompt": "an ancient stone road with worn mile markers stretching across a vast plain toward distant mountains at sunrise, long shadows, wide sky, no text, no inscriptions",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/07.jpg",
+  "prompt": "a full moon rising over a wide ocean at dusk, waves rolling onto a long beach, an ancient stone lighthouse on a distant headland, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/08.jpg",
+  "prompt": "a hooded figure standing on a high cliff at dawn looking out over a vast sea of clouds, the sun breaking over the horizon, wide sky, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-1100/09.jpg",
+  "prompt": "ancient ruins of a stone observatory on a hilltop under a sweeping starry sky with the milky way overhead, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

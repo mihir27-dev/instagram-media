@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-18-2100/r01.jpg",
+  "prompt": "a grand ancient Roman forum at dawn, marble temples and a raised speaking platform, a small crowd of robed figures far away seen from behind, golden light breaking through clouds, wide sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-2100/r02.jpg",
+  "prompt": "a lone older Roman man in a plain white toga standing upright and calm in a vast columned basilica hall, seen from far behind, shafts of light from high windows, no face visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-2100/r03.jpg",
+  "prompt": "the interior of an ancient Roman courtroom basilica, rows of empty stone benches, a single shaft of morning light falling on the bare floor, dust in the air, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-2100/r04.jpg",
+  "prompt": "a weathered marble statue of a calm robed ancient philosopher standing among ruins of a Greek agora at sunset, broken columns, wide orange sky, seen from a distance, no inscriptions, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-18-2100/r05.jpg",
+  "prompt": "a lone figure in a toga walking down wide stone steps away from a great columned building toward a sunlit city and the sea beyond, seen from behind, wide sky with light breaking through clouds, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
