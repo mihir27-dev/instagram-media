@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-19-2100/r01.jpg",
+  "prompt": "a wide university campus quad with old stone buildings and tall autumn trees under a bright sky, a few tiny distant figures walking on paths, seen from far away, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-2100/r02.jpg",
+  "prompt": "two workmen seen from behind carrying a large plain wooden door across a sunlit stone path between old buildings, long shadows, no faces visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-2100/r03.jpg",
+  "prompt": "a wide stone campus walkway seen from high above at golden hour, many tiny people walking in different directions casting long shadows, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-2100/r04.jpg",
+  "prompt": "a lone young man seen from behind standing where several stone paths cross on a campus lawn, looking toward distant old buildings, warm evening light, wide sky, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-2100/r05.jpg",
+  "prompt": "a single open wooden door standing alone in a wide grassy field under a dramatic sky with sunlight breaking through clouds, surreal and calm, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

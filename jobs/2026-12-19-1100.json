@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-19-1100/01.jpg",
+  "prompt": "a vast night sky over a calm mountain lake, two matching mountain peaks reflected in the still water, a lone hooded figure small on the shore seen from behind, stars everywhere, wide and awe-inspiring, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/02.jpg",
+  "prompt": "a lone climber standing between two great rock towers at sunrise, one side in cool shadow and the other lit gold, wide sky with light breaking through clouds, seen from far behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/03.jpg",
+  "prompt": "an immense ancient library hall at night with endless shelves rising into darkness, a single warm lamp on a long table, a tiny robed figure walking between the shelves, seen from far away, no text, no letters",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/04.jpg",
+  "prompt": "a wide stone bridge with two identical arches spanning a calm river at dawn, mist on the water, soft light breaking over distant hills, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/05.jpg",
+  "prompt": "a lighthouse on a rocky headland at dusk sending one bright beam across a wide sea, storm clouds parting to show stars, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/06.jpg",
+  "prompt": "a vast city of lights seen from a high hill at night, thousands of glowing streets branching like veins, a lone young man seen from behind looking out, wide starry sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/07.jpg",
+  "prompt": "a weathered marble statue of a seated thinker among overgrown ruins at twilight, ivy on broken columns, first stars in a deep violet sky, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/08.jpg",
+  "prompt": "a hooded figure standing at the top of long stone stairs cut into a cliff at sunrise, looking out over a sea of clouds, warm light breaking across the sky, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-19-1100/09.jpg",
+  "prompt": "a wide valley at dawn with a winding river splitting around a small island and joining again, mountains on both sides, light breaking through clouds, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]
