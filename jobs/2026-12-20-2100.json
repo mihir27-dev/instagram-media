@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-20-2100/r01.jpg",
+  "prompt": "a grand ancient Roman villa on a hillside above the sea at sunset, marble columns and gardens, warm light, wide sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-2100/r02.jpg",
+  "prompt": "a rugged rocky island coast with steep cliffs and a wild sea under a vast dramatic sky, a tiny lone cloaked figure on the shore seen from far away, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-2100/r03.jpg",
+  "prompt": "an ancient Roman palace courtyard at dawn with tall columns and long shadows, a tall cloaked man and a small boy walking together seen from behind, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-2100/r04.jpg",
+  "prompt": "a vast ancient Roman hall with marble floors and towering columns, shafts of light falling through high windows, a few tiny robed figures far away, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-2100/r05.jpg",
+  "prompt": "a simple wooden desk by an open arched window with an oil lamp and a scroll, overlooking a calm sea under a wide starry sky, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

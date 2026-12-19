@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-20-0800/r01.jpg",
+  "prompt": "a wide old city street at night after rain, many small taxi cabs with glowing headlights seen from high above, reflections on wet asphalt, no lettering, no signs, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-0800/r02.jpg",
+  "prompt": "a lone figure in a long coat seen from behind standing under a single street lamp at night on a wet empty street, distant blurred car lights, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-0800/r03.jpg",
+  "prompt": "a vast parking lot seen from directly above at dawn filled with rows of identical small cars, long shadows, soft golden light, no lettering, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-0800/r04.jpg",
+  "prompt": "an old stone courthouse with tall columns at dawn, wide sky with light breaking through clouds, a few tiny distant figures on the steps, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-20-0800/r05.jpg",
+  "prompt": "a single small car driving along an empty coastal road toward a huge sunrise over the sea, wide sky, light breaking through clouds, no lettering, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
