@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-21-1100/01.jpg",
+  "prompt": "a lone hooded figure seen from behind at the foot of a long winding stone staircase climbing a mountain toward a bright dawn sky, vast clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/02.jpg",
+  "prompt": "a quiet old hospital corridor with tall arched windows and morning light falling across the floor, empty, no people, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/03.jpg",
+  "prompt": "pages of a book blowing away in the wind across a wide empty beach at dusk, birds in the sky, no readable text, no people",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/04.jpg",
+  "prompt": "a large mirror standing alone in a stone room lit by a single lamp, reflecting a starry night sky through a window, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/05.jpg",
+  "prompt": "a climber seen from far behind reaching a ledge halfway up a tall sunlit cliff, the path below visible, wide sky, no face visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/06.jpg",
+  "prompt": "a single lamp glowing on a desk in a dark room by an open window, sheets of paper with star-shaped pencil lines, moonlight, no people, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/07.jpg",
+  "prompt": "two rivers flowing side by side through a wide green valley toward the sea at golden hour, seen from high above, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/08.jpg",
+  "prompt": "a young man seen from behind standing on a hilltop at sunrise looking over a wide valley, light breaking through clouds, no face visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1100/09.jpg",
+  "prompt": "a wide starry sky over a mountain range with a faint path of lamps leading up the slope, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

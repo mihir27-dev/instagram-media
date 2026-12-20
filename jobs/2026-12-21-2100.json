@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-21-2100/r01.jpg",
+  "prompt": "a small wooden table in a bright empty playroom with one round sweet on a white plate, a small wooden chair, soft morning light from a tall window, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-2100/r02.jpg",
+  "prompt": "a teenage student seen from behind walking up wide stone steps toward a grand old school building at sunrise, long shadows, wide sky, no face visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-2100/r03.jpg",
+  "prompt": "a vast crowd of tiny people crossing a wide plaza seen from high above at golden hour, long shadows, a few lone figures at the edges, no faces, no signs, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-2100/r04.jpg",
+  "prompt": "a wide valley with many different houses and gardens at dusk, warm lit windows, some homes large and some small, a winding river, enormous sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-2100/r05.jpg",
+  "prompt": "a small wooden table by a tall window at night with one round sweet on a white plate, moonlight and city lights outside, quiet room, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

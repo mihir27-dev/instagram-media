@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-21-1400/r01.jpg",
+  "prompt": "a tall weathered marble statue of a robed Roman man standing on a cliff above the sea at sunrise, seen from below and behind, vast sky with light breaking through clouds, no face visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1400/r02.jpg",
+  "prompt": "a quiet Roman courtyard at golden hour with a small fountain and columns, a writing desk with scrolls and an oil lamp under an arch, warm light, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1400/r03.jpg",
+  "prompt": "a young man seen from behind standing at the foot of a long stone staircase climbing a mountain, a tall robed figure far ahead at the top in sunlight, wide sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1400/r04.jpg",
+  "prompt": "a straight ancient Roman road of stone running perfectly straight across a wide green plain to the horizon at sunrise, long shadows, vast sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-1400/r05.jpg",
+  "prompt": "two cloaked figures walking side by side along a coastal path above the sea at dusk, seen from far behind, first stars in a wide sky, warm light on the water, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

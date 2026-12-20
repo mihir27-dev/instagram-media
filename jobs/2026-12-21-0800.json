@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-21-0800/r01.jpg",
+  "prompt": "a vast ancient Roman army camp on a plain at dawn, rows of tents and banners without symbols, smoke rising, enormous sky with light breaking through clouds, tiny figures far away, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-0800/r02.jpg",
+  "prompt": "the walls and hills of ancient Rome seen from a distance at dusk, a long column of soldiers with spears marching along a road toward the city, dramatic wide sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-0800/r03.jpg",
+  "prompt": "a lone robed philosopher with a grey beard seen from behind, walking among many helmeted Roman soldiers with spears and shields on a muddy road, evening light, no faces visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-0800/r04.jpg",
+  "prompt": "a tense crowd of Roman soldiers in a torchlit camp at night, shields and spears raised, sparks and smoke, a small cloaked figure in the middle seen from far away, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-21-0800/r05.jpg",
+  "prompt": "an empty Roman road leading toward a city on the horizon at sunrise, golden light breaking through clouds over green hills, wide sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
