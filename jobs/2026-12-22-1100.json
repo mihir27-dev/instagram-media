@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-22-1100/01.jpg",
+  "prompt": "a vast ancient Roman forum at sunrise seen from a hill, marble temples and columns, long shadows, light breaking through clouds, tiny distant figures, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/02.jpg",
+  "prompt": "a sunlit Greek island harbour with white stone houses climbing a hill above a deep blue bay, ancient ships at anchor, wide sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/03.jpg",
+  "prompt": "a Roman villa garden at dusk with tall cypress trees and a stone colonnade, two robed men walking together seen far away from behind, warm lamplight, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/04.jpg",
+  "prompt": "the ancient Acropolis of Athens on its rock at golden hour seen from far below, a painted colonnade in the foreground, wide glowing sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/05.jpg",
+  "prompt": "three scrolls tied with cord on a stone table by an open arched window, an oil lamp burning, a calm sea and a wide starry sky beyond, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/06.jpg",
+  "prompt": "a lone Roman writer seen from behind at a desk in a high stone room at night, an oil lamp, scrolls stacked around him, a full moon through the window, no face, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/07.jpg",
+  "prompt": "a crossroads of two ancient stone roads on a wide plain at sunrise, one road leading to a city on a hill and one to distant mountains, a lone traveller with a staff standing at the fork, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/08.jpg",
+  "prompt": "a weathered bronze statue of an ancient Greek athlete with fists raised in guard, standing on a cliff above a stormy sea, light breaking through dark clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/09.jpg",
+  "prompt": "a hooded figure standing on a high hill at dawn looking over a wide valley with a busy ancient city and fields below, sun breaking over the horizon, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-22-1100/10.jpg",
+  "prompt": "ancient marble ruins on a hilltop under a sweeping starry sky with the milky way overhead, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
