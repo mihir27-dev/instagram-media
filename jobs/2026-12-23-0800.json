@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-23-0800/r01.jpg",
+  "prompt": "an ancient Roman forum at dawn seen from a hill, temples and columns catching first golden light, wide sky with drifting clouds, small distant crowds, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-0800/r02.jpg",
+  "prompt": "a crowded ancient Roman street in evening lamplight, many small figures in togas talking in groups, seen from far above, warm light, no faces visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-0800/r03.jpg",
+  "prompt": "a wide grassy field beside a river outside an ancient city at sunrise, a leather ball resting on the grass, long shadows, light breaking through clouds, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-0800/r04.jpg",
+  "prompt": "a weathered marble statue of a Roman orator in a ruined colonnade at golden hour, ivy on broken columns, soft light, no inscriptions, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-0800/r05.jpg",
+  "prompt": "a lone figure in a simple cloak seen from behind walking across a sunlit ancient stone square toward open hills, wide bright sky, face not visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

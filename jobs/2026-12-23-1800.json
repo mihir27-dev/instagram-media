@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-23-1800/01.jpg",
+  "prompt": "a simple clay jug on a stone windowsill at dawn, a vast green valley and wide sky beyond, light breaking through clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/02.jpg",
+  "prompt": "a weathered marble statue of a seated old teacher in a ruined portico at golden hour, ivy on the broken columns, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/03.jpg",
+  "prompt": "a potter's workshop at dusk with rows of clay jugs and cups on wooden shelves, warm lamp light, an open door to a starry sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/04.jpg",
+  "prompt": "a single clay cup on a rough wooden table beside a small oil lamp, rain on the window behind, a wide stormy sky outside, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/05.jpg",
+  "prompt": "a lone hooded figure on a cliff top at sunrise holding a clay cup, seen from the side at a distance, face not visible, wide golden sky and sea below",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/06.jpg",
+  "prompt": "a small stone house on a hillside at dusk with warm lit windows and smoke rising from the chimney, a wide starry sky above, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/07.jpg",
+  "prompt": "a long stone staircase climbing a misty mountainside toward a bright opening in the clouds at dawn, a lone climber halfway up, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/08.jpg",
+  "prompt": "a wide river valley at sunrise with a single winding path leading toward distant mountains, light breaking through mist, a tiny walking figure on the path, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1800/09.jpg",
+  "prompt": "a wide starry sky over a quiet hillside with one small stone hut with a warm lit window and a path curving into the distance, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

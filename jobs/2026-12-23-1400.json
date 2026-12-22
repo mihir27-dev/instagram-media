@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-12-23-1400/r01.jpg",
+  "prompt": "an ancient river harbour city at dawn with Roman-era stone buildings and colonnades, mountains behind, wooden ships at the quay, wide golden sky, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1400/r02.jpg",
+  "prompt": "a grand Roman palace hall with tall marble columns and a long shaft of afternoon light, a simple travelling staff and a leather bag resting by an open doorway, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1400/r03.jpg",
+  "prompt": "a blank wax writing tablet and a stylus on a marble table beside a small oil lamp, storm clouds gathering beyond a tall arched window, no letters, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1400/r04.jpg",
+  "prompt": "two small robed figures seen from far away standing together on a palace terrace at sunset, one old man with a staff, faces not visible, vast orange sky over a city of rooftops",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1400/r05.jpg",
+  "prompt": "an ancient walled city gate in morning light with a road leading out across a plain, a crowd of tiny figures, light breaking through clouds, no banners, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-1400/r06.jpg",
+  "prompt": "a calm sea at dawn under a vast clearing sky, a lone cloaked figure standing on a rocky shore seen from behind, face not visible, first light on the water",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-23-2100/r01.jpg",
+  "prompt": "two grand pianos facing each other in an empty candle-lit eighteenth-century concert hall, tall windows with moonlight, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-2100/r02.jpg",
+  "prompt": "a sheet of plain paper folded into a small geometric shape on a wooden desk under a warm lamp, a starry night window behind, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-2100/r03.jpg",
+  "prompt": "a vast old library at night with towering shelves and a long table covered in open books and loose papers lit by lamps, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-2100/r04.jpg",
+  "prompt": "a huge crowd of tiny figures gathered on a hillside under a vast starry sky, warm light glowing from a distant open-air stage, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-23-2100/r05.jpg",
+  "prompt": "a lone figure seen from behind sitting by an open window at dawn, a small wooden music box on the sill, sunlight breaking over rolling hills, face not visible",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
