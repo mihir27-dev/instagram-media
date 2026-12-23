@@ -1,6 +1,6 @@
 [
  {
-  "out": "bg/2026-12-22-0800/r01.jpg",
+  "out": "bg/2026-12-24-1400/r01.jpg",
   "prompt": "an empty old European concert hall seen from the stage, warm golden light, rows of seats, a small violin and its bow lying on a music stand in the foreground, no cello, no people, no text",
   "w": 1024,
   "h": 1024,
@@ -8,7 +8,7 @@
   "look": "night"
  },
  {
-  "out": "bg/2026-12-22-0800/r02.jpg",
+  "out": "bg/2026-12-24-1400/r02.jpg",
   "prompt": "a lone young violinist seen from behind practising by a tall window at dawn in a simple room, soft light breaking through, sheet music stand, no face, no readable text",
   "w": 1024,
   "h": 1024,
@@ -16,7 +16,7 @@
   "look": "night"
  },
  {
-  "out": "bg/2026-12-22-0800/r03.jpg",
+  "out": "bg/2026-12-24-1400/r03.jpg",
   "prompt": "a large brass hourglass on a stone ledge with sand falling, a vast sky at sunrise behind it, light breaking through clouds, no text",
   "w": 1024,
   "h": 1024,
@@ -24,7 +24,7 @@
   "look": "night"
  },
  {
-  "out": "bg/2026-12-22-0800/r04.jpg",
+  "out": "bg/2026-12-24-1400/r04.jpg",
   "prompt": "a vast old library with tall wooden shelves and long reading tables, shafts of light through high windows, a few tiny distant figures, no faces, no readable text",
   "w": 1024,
   "h": 1024,
@@ -32,7 +32,7 @@
   "look": "night"
  },
  {
-  "out": "bg/2026-12-22-0800/r05.jpg",
+  "out": "bg/2026-12-24-1400/r05.jpg",
   "prompt": "a lone hooded climber on a winding mountain path at sunrise, wide valley below, light breaking over distant peaks, seen from behind, no text",
   "w": 1024,
   "h": 1024,
