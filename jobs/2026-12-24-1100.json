@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-24-1100/01.jpg",
+  "prompt": "a narrow mountain road blocked by a huge fallen boulder at sunrise, a path winding around it toward a bright valley, wide golden sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/02.jpg",
+  "prompt": "a weathered marble statue of a bearded Roman emperor in a ruined colonnade at golden hour, ivy on broken columns, generic face, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/03.jpg",
+  "prompt": "an old leather-bound book lying open on a stone table in a sunlit ruin, blank pages, light breaking through a broken roof, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/04.jpg",
+  "prompt": "a crowded ancient Roman market street at dusk seen from above, many tiny figures among stalls and lanterns, warm light, no readable signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/05.jpg",
+  "prompt": "a lone traveller in a hooded cloak walking into a strong wind across an open plain under a vast stormy sky with sunlight breaking through, seen from behind, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/06.jpg",
+  "prompt": "a small sailing ship holding its course through high waves under a dramatic sky, a beam of light on the water ahead, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/07.jpg",
+  "prompt": "a stone mason's yard at sunrise where a rough boulder is being carved into steps leading up a hillside, tools resting on a block, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/08.jpg",
+  "prompt": "a long stone staircase climbing a misty mountainside toward a bright opening in the clouds at dawn, a lone climber halfway up, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1100/09.jpg",
+  "prompt": "a wide valley at sunrise with a winding road curving around a large rock toward distant mountains, light breaking through mist, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-24-1800/01.jpg",
+  "prompt": "a long university corridor at night with a row of closed wooden doors, each with a thin line of warm light underneath, moonlight through tall windows, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/02.jpg",
+  "prompt": "an old radio speaker and a desk lamp in an empty study room at night, sound waves drawn as faint light rings, a starry window behind, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/03.jpg",
+  "prompt": "a single open door spilling warm golden light into a dark corridor, a lone figure stepping through it seen from behind, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/04.jpg",
+  "prompt": "five lit windows in a dark apartment building at night, each window with a small silhouette standing still, seen from the street far below, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/05.jpg",
+  "prompt": "an old city street at night in the 1960s with brick apartment buildings and glowing windows, empty pavement, a single street lamp, no people, no readable signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/06.jpg",
+  "prompt": "an archive room with tall shelves of old newspapers and files under a warm lamp, dust in a beam of light, no people, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/07.jpg",
+  "prompt": "a wide city square at night seen from high above, many small figures under street lamps, warm light, rain-wet stones reflecting the glow, no readable signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/08.jpg",
+  "prompt": "a crowd of small figures on a lamp-lit street at night with one figure stepping forward from the crowd, arms open in a calming gesture, seen from a distance, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/09.jpg",
+  "prompt": "a lone climber reaching down from a rocky ledge to help another climber up at sunrise, a vast golden valley below, both seen from a distance, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-1800/10.jpg",
+  "prompt": "a wide starry sky over a quiet town square with warm lit windows and a path leading toward distant hills, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

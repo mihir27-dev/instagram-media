@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-24-0800/r01.jpg",
+  "prompt": "an old brass pendulum wall clock with a plain blank face and no numerals on a stone wall of a candle-lit hall, a tall arched window with a starry sky beside it, no people, no text, no numbers",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-0800/r02.jpg",
+  "prompt": "a vast starry night sky with soft motion-blurred star trails over a dark mountain ridge, a lone figure seen from behind looking up, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-0800/r03.jpg",
+  "prompt": "an ancient stone arch bridge spanning a deep misty gorge at dawn, light breaking through the clouds, the last keystone in place, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-0800/r04.jpg",
+  "prompt": "an old observatory hall at night with brass instruments, globes and a large telescope pointing through an open dome at a sky full of stars, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-0800/r05.jpg",
+  "prompt": "a lone hooded figure on a cliff at sunrise looking toward a tall ancient clock tower across a wide valley, golden sky and light breaking through clouds, face not visible, no numerals, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

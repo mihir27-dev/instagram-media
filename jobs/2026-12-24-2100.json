@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-24-2100/r01.jpg",
+  "prompt": "an ancient Greek stone portico at golden hour with a small crowd of listeners in robes gathered around an old bearded teacher, seen from a distance, no clear faces, no inscriptions, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-2100/r02.jpg",
+  "prompt": "a weathered marble statue of a calm old bearded philosopher standing in a ruined colonnade, light breaking through clouds behind him, generic face, no inscriptions, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-2100/r03.jpg",
+  "prompt": "a still mountain lake at dawn perfectly reflecting snowy peaks while a storm passes in the distance, light breaking through, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-2100/r04.jpg",
+  "prompt": "the interior of a grand ancient Roman basilica law court with tall columns and a crowd of tiny figures in togas, warm lamplight and a high window with a starry sky, no clear faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-24-2100/r05.jpg",
+  "prompt": "a lone hooded figure standing calmly on a cliff top at sunrise as wind sweeps the grass, a vast golden sky and sea below, seen from behind, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
