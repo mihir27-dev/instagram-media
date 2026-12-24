@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-25-1100/01.jpg",
+  "prompt": "a wide ancient city at dawn seen from a hilltop, a river winding through it, two roads splitting in front of the viewer, golden mist, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/02.jpg",
+  "prompt": "two lit lanterns standing on a stone table in a dark hall, one steady flame and one flickering, starry window behind, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/03.jpg",
+  "prompt": "a lone figure seen from behind walking along a safe, lamp-lit stone path across a wide meadow at dusk, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/04.jpg",
+  "prompt": "the same ancient city at dusk under heavy storm clouds, a river winding through it, two roads splitting in front of the viewer, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/05.jpg",
+  "prompt": "a climber seen from far away leaping across a gap between two cliffs at dusk, vast sky behind, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/06.jpg",
+  "prompt": "a still mountain lake at dawn reflecting the peaks perfectly, the reflection identical to the mountains, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/07.jpg",
+  "prompt": "an old weathered statue of a thinker sitting on a rock at the edge of a cliff, half lit by sunrise and half in shadow, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/08.jpg",
+  "prompt": "a great crowd of tiny figures gathered in a vast ancient amphitheatre at golden hour, seen from high above, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/09.jpg",
+  "prompt": "a lone hooded figure on a hilltop at sunrise looking down at two roads that meet again in the distance, a vast golden valley, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1100/10.jpg",
+  "prompt": "a wide starry sky over a quiet ancient town with warm lit windows and a road leading toward distant hills, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

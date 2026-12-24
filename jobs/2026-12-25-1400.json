@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-25-1400/r01.jpg",
+  "prompt": "an ancient Roman villa hall at dusk with tall columns, a long wooden table and glowing oil lamps, a starry sky beyond the open courtyard, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1400/r02.jpg",
+  "prompt": "two cloaked travellers walking side by side on an ancient Roman road at sunrise, seen from behind, cypress trees and golden hills, faces not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1400/r03.jpg",
+  "prompt": "a vast starry night sky with the Milky Way over a quiet ancient Mediterranean town, many small lit windows, wide view, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1400/r04.jpg",
+  "prompt": "a weathered marble statue of a Roman philosopher with a calm generic face in a ruined colonnade, light breaking through clouds behind him, no inscriptions, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1400/r05.jpg",
+  "prompt": "a busy ancient harbour market at golden hour seen from high above, many tiny figures walking between stalls and ships, warm light, no faces, no readable signs, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

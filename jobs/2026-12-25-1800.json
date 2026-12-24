@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-25-1800/01.jpg",
+  "prompt": "the steps of a grand ancient Roman senate house at dawn, tall bronze doors standing open, golden light across the marble, no people, no inscriptions, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/02.jpg",
+  "prompt": "an ancient Roman palace on a hill at night under a stormy sky, a few lit windows, moonlight breaking through clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/03.jpg",
+  "prompt": "a grand Roman temple at dusk with rows of lit braziers and smoke rising into a purple sky, a crowd of tiny figures in togas on the steps, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/04.jpg",
+  "prompt": "an ancient stone calendar wheel half covered in ivy in a moonlit ruined courtyard, no readable letters, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/05.jpg",
+  "prompt": "inside a vast Roman senate chamber with rows of seated figures in togas, one figure walking alone toward a bright open doorway, seen from behind, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/06.jpg",
+  "prompt": "a lone cloaked figure walking down wide marble steps into a windy city square at dusk, long shadow, storm clouds gathering, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/07.jpg",
+  "prompt": "a single lamp burning in a window of a dark ancient city at night while every other window is dark, stars above, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/08.jpg",
+  "prompt": "an old teacher and a younger man seen from behind sitting on a stone bench in a garden of cypress trees at sunset, faces not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/09.jpg",
+  "prompt": "a lone climber standing on a summit at sunrise above a sea of clouds, arms at rest, a vast golden sky, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-1800/10.jpg",
+  "prompt": "a wide starry sky over ancient Rome's hills with warm lit windows and a road leading out of the city, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

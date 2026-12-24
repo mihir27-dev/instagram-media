@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-25-0800/r01.jpg",
+  "prompt": "an ancient wooden writing desk lit by a single oil lamp, a blank papyrus scroll and a reed pen, an open window showing a starry harbour, warm glow, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-0800/r02.jpg",
+  "prompt": "an ancient Greek seaside town at sunrise with a small colonnaded courtyard by the bay, tiny distant figures in robes gathered around a seated teacher, golden light on the water, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-0800/r03.jpg",
+  "prompt": "many blank papyrus pages carried on the wind high over the terracotta rooftops of an ancient city at sunrise, wide sky, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-0800/r04.jpg",
+  "prompt": "a Roman legion in formation on a vast mountain plain seen from far above, storm clouds parting with shafts of sunlight, tiny figures, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-25-0800/r05.jpg",
+  "prompt": "a lone traveller in a cloak seen from behind on a high ancient road overlooking a vast golden valley at sunrise, ruins of columns beside the road, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
