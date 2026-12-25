@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-26-1400/r01.jpg",
+  "prompt": "a crowded ancient marketplace seen from a high balcony at golden hour, hundreds of tiny figures and warm lanterns, a sense of noise and life, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1400/r02.jpg",
+  "prompt": "a lone young man seen from behind standing still in the middle of a busy city square at dusk while blurred crowds stream past him, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1400/r03.jpg",
+  "prompt": "a vast canyon at sunrise with a single shaft of light reaching the valley floor, birds in the distance, awe, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1400/r04.jpg",
+  "prompt": "a grand old concert hall seen from the back, rows of empty red seats and one spotlight on an empty stage, warm light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1400/r05.jpg",
+  "prompt": "a hooded figure seen from behind on a cliff edge above a sea of clouds at dawn, turning toward a distant glowing horizon, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

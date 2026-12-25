@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-26-2100/r01.jpg",
+  "prompt": "the torchlit courtyard of an ancient Roman palace at night, rows of soldiers in armour seen from far behind, one older man in a plain cloak approaching, faces not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-2100/r02.jpg",
+  "prompt": "an old Roman teacher and a young student seen from behind walking under a long colonnade at sunset, golden light between the columns, faces not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-2100/r03.jpg",
+  "prompt": "an ancient library with shelves of scrolls lit by a single oil lamp, a scroll unrolled on a wooden table, no people, no readable writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-2100/r04.jpg",
+  "prompt": "a grand view of ancient Rome at dawn from a hill, temples and the forum below, light breaking through clouds over the city, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-2100/r05.jpg",
+  "prompt": "a weathered marble statue of a bearded philosopher standing alone in a ruined garden under a vast starry sky, no inscription, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-26-1100/01.jpg",
+  "prompt": "a warm oil lamp glowing on a stone windowsill of an ancient Roman house, a vast starry sky and moonlit hills beyond, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/02.jpg",
+  "prompt": "an old philosopher seen from behind sitting on a terrace above a moonlit sea, cloak around his shoulders, stars overhead, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/03.jpg",
+  "prompt": "a quiet ancient Roman villa at night with one window just going dark, cypress trees and a sky full of stars, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/04.jpg",
+  "prompt": "a long winding road across hills seen from high above at dusk, the whole path visible back to the horizon, warm last light, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/05.jpg",
+  "prompt": "a still mountain lake at night perfectly reflecting the stars and a lone figure standing on the shore, seen from behind, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/06.jpg",
+  "prompt": "a young man seen from behind setting down a heavy pack at the top of a hill at sunrise, open sky and light breaking through clouds, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/07.jpg",
+  "prompt": "a peaceful moonlit bay with small boats at anchor and calm water, a soft glow on the horizon, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/08.jpg",
+  "prompt": "a lone climber on a summit ridge at dawn looking out over a sea of clouds, golden sky, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1100/09.jpg",
+  "prompt": "a wide starry sky over quiet ancient hills with one warm lit window far below, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

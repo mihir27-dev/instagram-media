@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-26-1800/01.jpg",
+  "prompt": "a huge crowd of tiny figures crossing a wide stone plaza seen from high above at golden hour, long shadows all pointing the same way, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/02.jpg",
+  "prompt": "a sunlit university campus with old sandstone arches and palm trees, a single small figure walking along a long arcade, seen from far away, no faces, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/03.jpg",
+  "prompt": "two paths splitting in a golden field under a wide evening sky, one lone figure standing at the fork seen from behind, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/04.jpg",
+  "prompt": "a group of tiny figures walking together up a sunny hillside toward a bright sky, seen from far behind, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/05.jpg",
+  "prompt": "a group of tiny figures walking together down the other side of the same hill toward a calm blue valley at dusk, seen from far behind, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/06.jpg",
+  "prompt": "a mountain ridge dividing a sunlit valley from a stormy one, sharp light on one side and rain clouds on the other, wide landscape, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/07.jpg",
+  "prompt": "a lone figure seen from behind looking at their reflection in a vast still lake that mirrors a sky full of stars, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/08.jpg",
+  "prompt": "a young man seen from behind walking toward two distant lit houses on a wide plain at dusk, stars appearing, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-1800/09.jpg",
+  "prompt": "a wide sky full of stars over a quiet town square with warm lit windows, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

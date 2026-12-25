@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-26-0800/r01.jpg",
+  "prompt": "three wide ancient stone steps rising out of a calm sea toward a glowing dawn sky, mist, sense of scale, no people, no text, no numbers",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-0800/r02.jpg",
+  "prompt": "a lone hooded traveller seen from behind at a fork of three mountain paths under a vast starry sky, face not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-0800/r03.jpg",
+  "prompt": "a long staircase climbing up a sheer cliff into clouds lit by golden light, tiny figure halfway up, awe, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-0800/r04.jpg",
+  "prompt": "an empty old university lecture hall with curved wooden benches and tall windows, warm sunlight falling across the seats, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-26-0800/r05.jpg",
+  "prompt": "a lighthouse on a rocky point sweeping its beam across a stormy sea at night, light breaking through clouds, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
