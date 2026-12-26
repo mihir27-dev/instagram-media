@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2026-12-27-1800/01.jpg",
+  "prompt": "ruins of an ancient Greek theatre on a hillside above the sea at dawn, light breaking through clouds over the water, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/02.jpg",
+  "prompt": "a weathered marble statue of a bearded philosopher on a cliff above a calm sea, soft morning light, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/03.jpg",
+  "prompt": "a lone hooded figure seen from behind standing calmly in light rain on a stone bridge, a city of warm lights beyond, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/04.jpg",
+  "prompt": "a wide university courtyard of old stone arches at golden hour, many tiny distant figures crossing it, long shadows, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/05.jpg",
+  "prompt": "an empty wooden stage with a single spotlight in a grand old hall, rows of empty seats in shadow, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/06.jpg",
+  "prompt": "a small boat holding steady on a choppy grey sea as sunlight breaks through storm clouds, wide horizon, tiny figure aboard, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/07.jpg",
+  "prompt": "a winding mountain path disappearing into mist, the far end hidden, soft light above, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/08.jpg",
+  "prompt": "a single oil lamp glowing on a stone windowsill at dusk, rain on the glass, a wide valley and clearing sky outside, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1800/09.jpg",
+  "prompt": "a wide sky full of stars above ancient ruins on a hill, the sea glowing faintly, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

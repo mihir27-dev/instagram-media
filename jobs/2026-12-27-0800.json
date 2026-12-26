@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-27-0800/r01.jpg",
+  "prompt": "an ancient wooden merchant ship on a rough sea at dawn, bolts of purple cloth on deck, storm clouds breaking with shafts of golden light, tiny distant figures, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-0800/r02.jpg",
+  "prompt": "a small ancient bookshop with shelves of rolled scrolls opening onto a sunlit Athens street lined with columns, a tiny robed figure walking past in the distance, no faces, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-0800/r03.jpg",
+  "prompt": "a busy ancient Greek street of potters' workshops at golden hour, a round clay pot resting on a stone step, tiny distant figures, wide warm sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-0800/r04.jpg",
+  "prompt": "a broken clay pot on ancient paving stones with spilled lentils, a wooden walking staff lying beside it, warm afternoon light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-0800/r05.jpg",
+  "prompt": "a wide view of an ancient city at sunset seen from a hill, a temple on a rock in the distance, two small robed figures walking together down the road seen from behind, faces not visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

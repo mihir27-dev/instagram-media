@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-27-1100/01.jpg",
+  "prompt": "a vast old school building on a hill at sunrise, rows of tall windows catching golden light, a wide sky with clouds breaking, tiny distant figures on the steps, no faces, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/02.jpg",
+  "prompt": "a single bright lamp glowing in the window of a small schoolhouse under a huge starry sky, wide snowy field, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/03.jpg",
+  "prompt": "a sunlit classroom with old wooden desks and tall arched windows, chalk dust in beams of light, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/04.jpg",
+  "prompt": "young saplings growing in neat rows in a wide green field at dawn, one row slightly taller, long soft shadows, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/05.jpg",
+  "prompt": "an old brass weighing scale on a stone table in a dim library, a shaft of light from a high window, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/06.jpg",
+  "prompt": "a wide calm sea under a vast evening sky with a single small sailboat far out, gentle waves, no people visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/07.jpg",
+  "prompt": "a teacher's empty desk at the front of a large sunlit classroom on the first morning of term, rows of empty chairs, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/08.jpg",
+  "prompt": "a narrow mountain stream catching sunlight as it winds down into a wide green valley, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/09.jpg",
+  "prompt": "two figures seen from far behind sitting on a stone wall above a wide valley at golden hour, talking, faces not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-27-1100/10.jpg",
+  "prompt": "a wide sky full of stars over a quiet old town with a lit schoolhouse window, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
