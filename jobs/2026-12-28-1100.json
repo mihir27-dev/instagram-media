@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-28-1100/01.jpg",
+  "prompt": "a sunlit hillside vineyard above a wide valley in late summer, an old stone villa among cypress trees, soft clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/02.jpg",
+  "prompt": "a wax tablet and a stylus on a worn wooden table beside an open window, morning light, olive trees outside, blank tablet, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/03.jpg",
+  "prompt": "a quiet bedroom in an ancient Roman villa at dawn, linen curtains moving in a breeze, pale gold light on a stone floor, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/04.jpg",
+  "prompt": "rows of grapevines heavy with dark grapes under a bright afternoon sun, woven baskets on the ground, a wide blue sky, distant hills, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/05.jpg",
+  "prompt": "a single bunch of grapes hanging high on a vine against a glowing evening sky, low sun behind, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/06.jpg",
+  "prompt": "a warm lamp-lit room in an old villa at dusk, two empty chairs by a window, the vineyard and hills fading into blue twilight outside, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/07.jpg",
+  "prompt": "a lone figure seen from behind on a villa terrace looking over a valley at night under a vast starry sky, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/08.jpg",
+  "prompt": "a wide valley at sunrise seen from a hill, mist over vineyards and a river, light breaking through clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/09.jpg",
+  "prompt": "a single oil lamp glowing on a stone windowsill beside a blank sheet of paper, a starry sky over hills outside, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1100/10.jpg",
+  "prompt": "a wide night sky full of stars over a hillside vineyard and an old villa with one lit window, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

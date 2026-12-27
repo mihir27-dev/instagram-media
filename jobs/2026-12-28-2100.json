@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-28-2100/r01.jpg",
+  "prompt": "a small donkey in an ancient Greek courtyard at dusk beside a fig tree heavy with fruit, warm lamplight from a doorway, wide violet sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-2100/r02.jpg",
+  "prompt": "a basket of ripe purple figs spilled on old stone steps in golden evening light, a clay wine jug nearby, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-2100/r03.jpg",
+  "prompt": "a weathered marble statue of a bearded old philosopher with a gentle smile on a hill above Athens at sunset, vast glowing sky, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-2100/r04.jpg",
+  "prompt": "an ancient banquet hall with long tables and oil lamps, cups of wine, empty couches, warm golden light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-2100/r05.jpg",
+  "prompt": "ruins of an ancient Greek colonnade under a vast starry sky, a crescent moon, soft blue light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

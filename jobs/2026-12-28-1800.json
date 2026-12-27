@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-28-1800/01.jpg",
+  "prompt": "a vast city at dawn seen from high above, a maze of winding streets and a river curving through, warm light breaking through clouds, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/02.jpg",
+  "prompt": "an old paper street map spread on a wooden desk under a lamp, a tangle of streets with no labels, a window showing city lights at dawn, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/03.jpg",
+  "prompt": "a lone motorcyclist seen from behind riding through narrow old streets in early morning mist, face not visible, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/04.jpg",
+  "prompt": "a long row of old townhouses along a curving street at sunrise, golden light on the stone, no people, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/05.jpg",
+  "prompt": "a winding river through a great city seen from a hill at dawn, bridges catching the first light, a wide glowing sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/06.jpg",
+  "prompt": "a winding mountain road disappearing into mist, the far end hidden, soft light above, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/07.jpg",
+  "prompt": "a fork in an old cobbled road at dusk, one way lit by streetlamps, the other fading into fog, no people, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/08.jpg",
+  "prompt": "a city skyline at night under a vast starry sky, thousands of tiny lit windows, a river reflecting the lights, no signs, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/09.jpg",
+  "prompt": "a lone figure seen from behind standing at a high window looking over a sunlit city, a folded map in hand, face not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-28-1800/10.jpg",
+  "prompt": "a wide sky full of stars above a sleeping city and a winding river, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
