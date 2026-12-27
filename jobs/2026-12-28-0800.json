@@ -1,42 +1,10 @@
 [
  {
-  "out": "bg/2026-12-28-0800/r01.jpg",
-  "prompt": "inside an empty old commuter train carriage at sunrise, rows of seats, golden light pouring through wide windows, fields passing outside, no people, no signs, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 300,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-28-0800/r02.jpg",
-  "prompt": "a long passenger train crossing a high steel bridge over a wide river at dawn, a distant city skyline glowing under a vast pink sky, no logos, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 301,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-28-0800/r03.jpg",
-  "prompt": "two figures seen from behind sitting side by side at a train window, silhouetted against bright morning light over open plains, faces not visible, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 302,
-  "look": "night"
- },
- {
   "out": "bg/2026-12-28-0800/r04.jpg",
-  "prompt": "a busy railway platform under a great glass and iron canopy, many tiny distant figures, beams of morning sunlight through steam, no faces, no signs, no text",
+  "prompt": "a busy railway platform under a great glass and iron canopy, many tiny distant figures, beams of morning sunlight through steam, no faces, no signs, no text, plain blank surfaces, no lettering anywhere",
   "w": 1024,
   "h": 1024,
-  "seed": 303,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-28-0800/r05.jpg",
-  "prompt": "a city bus driving along a wide empty avenue toward a sunrise between tall buildings, warm light on wet road, no logos, no signs, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 304,
+  "seed": 911,
   "look": "night"
  }
 ]
