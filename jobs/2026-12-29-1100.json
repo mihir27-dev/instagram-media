@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-29-1100/01.jpg",
+  "prompt": "a lone traveller seen from far behind on a high mountain path at sunrise, a vast sea of clouds below, golden light breaking through, no face visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/02.jpg",
+  "prompt": "a sealed scroll tied with cord resting on a stone ledge of an ancient Roman villa overlooking the sea at dawn, soft light, no people, no readable text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/03.jpg",
+  "prompt": "golden sand pouring through open hands into a strong wind on a wide beach at sunset, the grains glowing, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/04.jpg",
+  "prompt": "an empty wooden rowing boat drifting away from a stone pier on a calm wide lake in morning mist, mountains behind, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/05.jpg",
+  "prompt": "a weathered marble statue of a Roman philosopher holding a scroll, on a cliff above the sea at golden hour, vast glowing sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/06.jpg",
+  "prompt": "a climber seen from behind gripping a rock handhold high on a sunlit cliff face, a wide valley far below, no face visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/07.jpg",
+  "prompt": "a single oil lamp lighting an ancient wooden writing desk with a quill and blank papyrus by an open window at first light, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/08.jpg",
+  "prompt": "a chariot track through ruins of an ancient Roman circus under fast-moving clouds at sunrise, long light streaks, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/09.jpg",
+  "prompt": "a young man seen from behind walking up stone steps toward a bright doorway at the top of an ancient stairway, morning light, no face visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1100/10.jpg",
+  "prompt": "a wide starry sky over an ancient Roman villa on a hill above the sea, one lit window, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-29-1400/r01.jpg",
+  "prompt": "a vast marble hall of an ancient Roman palace at dusk, golden light pouring through tall columns, an empty throne far away, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1400/r02.jpg",
+  "prompt": "endless wooden shelves of rolled papyrus scrolls rising to the ceiling of a lamp-lit ancient Roman library, warm light, no people, no readable text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1400/r03.jpg",
+  "prompt": "a weathered marble statue of a calm bearded Roman teacher in a toga standing in an ancient courtyard under a dramatic sunset sky, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1400/r04.jpg",
+  "prompt": "a small rocky island in a vast sea at sunrise, a single ancient sailing ship heading toward it, light breaking through clouds, no people visible, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-1400/r05.jpg",
+  "prompt": "a single oil lamp glowing beside an open scroll on a stone ledge overlooking a calm sea under a vast starry sky, no readable text, no people",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

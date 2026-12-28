@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-29-0800/r01.jpg",
+  "prompt": "two empty wooden chairs facing each other in a sunlit room with a tall arched window overlooking a city at morning, warm light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-0800/r02.jpg",
+  "prompt": "a winding stone staircase climbing through clouds toward bright light, each step brighter than the last, wide sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-0800/r03.jpg",
+  "prompt": "two small wooden boats drifting close together on a calm wide lake at sunrise, soft mist, mountains behind, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-0800/r04.jpg",
+  "prompt": "two glowing lanterns hanging side by side on an old stone bridge over a river at dusk, soft city lights in the distance, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-29-0800/r05.jpg",
+  "prompt": "a small cafe table by a large window at night with two cups of tea, warm lamplight, city lights glowing outside, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
