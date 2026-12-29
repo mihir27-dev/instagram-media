@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-30-0800/r01.jpg",
+  "prompt": "a rich purple cloak draped over a carved marble chair in a vast ancient hall, a shaft of morning light through high columns, dust in the air, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-0800/r02.jpg",
+  "prompt": "a simple clay wine cup and a single silver fish on a plain wooden table in an ancient stone courtyard at dawn, olive trees behind, still life, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-0800/r03.jpg",
+  "prompt": "a weathered marble statue of a robed figure standing in ruins, its gold paint long worn away, light breaking through storm clouds over a wide plain, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-0800/r04.jpg",
+  "prompt": "a small hooded figure standing before a tall glittering golden doorway in an enormous dark hall, seen from far behind, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-0800/r05.jpg",
+  "prompt": "a heap of raw undyed sheep's wool beside a small stone bowl of deep purple dye on a rock ledge above the sea at sunrise, wide bright sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

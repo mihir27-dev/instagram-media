@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2026-12-30-1100/01.jpg",
+  "prompt": "a lone climber with arms raised on a small foothill summit at sunrise, while a vast snow-capped mountain range rises far behind into the clouds, wide sky, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/02.jpg",
+  "prompt": "a crowded ancient amphitheatre seen from high above at golden hour, one small figure standing to speak while tiny figures listen, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/03.jpg",
+  "prompt": "a grand old university library hall with long wooden tables and tall arched windows, morning light falling on three closed books, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/04.jpg",
+  "prompt": "a lone hooded figure on a low grassy hill looking up at a far higher mountain peak glowing in the evening sun, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/05.jpg",
+  "prompt": "dice scattered across an old stone table under a single shaft of light in a wide dim hall, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/06.jpg",
+  "prompt": "a wide flat salt plain under a huge sky at dusk, a single distant figure walking toward the horizon, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/07.jpg",
+  "prompt": "thousands of small paper lanterns rising over a wide river at night, a crowd far below on the banks, faces not visible, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/08.jpg",
+  "prompt": "a long stone staircase rising up a cliff face toward light breaking through clouds, one small figure halfway up, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/09.jpg",
+  "prompt": "a single lamp glowing on a wooden desk by an open window, a notebook with blank pages, mountains at dawn outside, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-30-1100/10.jpg",
+  "prompt": "a wide sky full of stars over snowy mountain peaks and a quiet valley with a few lit windows, full bleed scene, no border, no frame, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]
