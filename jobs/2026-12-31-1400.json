@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2026-12-31-1400/r01.jpg",
+  "prompt": "a weathered marble statue of a bearded old philosopher leaning on a walking staff, standing in sunlit ruins on a hill above a wide blue sea, bright sky with tall clouds, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-1400/r02.jpg",
+  "prompt": "a long ancient stone road winding across green hills toward distant mountains at sunrise, one tiny walker far along it, vast golden sky, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-1400/r03.jpg",
+  "prompt": "a small campfire burning down to quiet embers on a rocky plateau at dusk, a thin line of smoke rising into a vast calm sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-1400/r04.jpg",
+  "prompt": "a long row of smooth white pebbles laid in a neat line along a stone ledge above the sea, morning sun, gentle waves far below, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-1400/r05.jpg",
+  "prompt": "an old stone fortress wall crumbling into ivy and wildflowers on a green hillside, warm sunlight, swallows in a wide sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-1400/r06.jpg",
+  "prompt": "a calm wide sea at dawn after a storm, sunlight breaking through parting clouds, a lone cloaked figure standing on a cliff seen from behind, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]

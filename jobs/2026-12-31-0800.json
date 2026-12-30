@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2026-12-31-0800/r01.jpg",
+  "prompt": "a vast ancient library with endless shelves rising into warm light, one small hooded figure seen from behind reaching toward a single glowing book on a high shelf just out of reach, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-0800/r02.jpg",
+  "prompt": "a small wooden boat with a curved woven roof drifting on a wide misty river at dawn, green mountains beyond, golden light breaking through the mist, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-0800/r03.jpg",
+  "prompt": "an enormous half-buried ancient stone statue head in golden desert dunes under a wide sky at sunrise, a tiny traveller looking up at it, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-0800/r04.jpg",
+  "prompt": "deep wheel ruts in fresh snow on a high mountain road at dawn, an old wooden cart standing stuck in one rut, vast peaks and light breaking through clouds, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2026-12-31-0800/r05.jpg",
+  "prompt": "a young man seen from behind opening a large old book at a tall sunlit window high above a city of domes and towers, bright morning sky, no face, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
