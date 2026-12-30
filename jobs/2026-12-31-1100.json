@@ -1,82 +1,18 @@
 [
  {
-  "out": "bg/2026-12-31-1100/01.jpg",
-  "prompt": "a lone traveller in a rough wool cloak eating a crust of bread on a cliff top above a vast sunlit sea, seen from behind, wide bright sky, no face, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 300,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/02.jpg",
-  "prompt": "a few squares of dark chocolate on a plain white plate on a wooden table by a tall open window, soft morning light, a wide green garden outside, no people, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 301,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/03.jpg",
-  "prompt": "a small wrapped gift box left unopened on a stone windowsill above a wide valley at dawn, mist in the valley, no people, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 302,
-  "look": "night"
- },
- {
   "out": "bg/2026-12-31-1100/04.jpg",
-  "prompt": "a young man seen from behind sitting on a grassy hillside at sunrise, golden light pouring over a huge valley and distant mountains, no face, no text",
+  "prompt": "a young man seen from behind standing in the centre of a wide grassy hilltop at sunrise, whole figure visible, a bright golden sun rising over a huge valley full of mist, no face, no text",
   "w": 1080,
   "h": 1350,
-  "seed": 303,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/05.jpg",
-  "prompt": "a Roman villa terrace above a wide blue bay at golden hour, a small writing table with blank wax tablets and a stylus, the sea and a distant mountain beyond, no people, no writing, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 304,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/06.jpg",
-  "prompt": "a simple clay bowl of plain porridge and a folded coarse brown wool cloak on a rough wooden bench in a bare stone room, sunlight from a small window, no people, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 305,
+  "seed": 741,
   "look": "night"
  },
  {
   "out": "bg/2026-12-31-1100/07.jpg",
-  "prompt": "a hooded figure in a rough cloak standing calmly at the edge of a cliff, looking out over a vast stormy sea with sunlight breaking through the clouds, seen from behind, no face, no text",
+  "prompt": "a small hooded figure standing calmly on a high cliff edge in the middle of the frame, a vast sea below, a bright break of sunlight through dark storm clouds, seen from behind, no face, no text",
   "w": 1080,
   "h": 1350,
-  "seed": 306,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/08.jpg",
-  "prompt": "Roman soldiers drilling in formation on a wide green plain under a bright sky with tall clouds, tiny distant figures, no faces, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 307,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/09.jpg",
-  "prompt": "a single square of chocolate resting on a large flat stone beside a high mountain path, enormous snowy peaks and clouds behind, no people, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 308,
-  "look": "night"
- },
- {
-  "out": "bg/2026-12-31-1100/10.jpg",
-  "prompt": "a wide starry sky over a calm sea and a small lit lighthouse on a rocky headland, full bleed scene, no border, no frame, no text",
-  "w": 1080,
-  "h": 1350,
-  "seed": 309,
+  "seed": 747,
   "look": "night"
  }
 ]
