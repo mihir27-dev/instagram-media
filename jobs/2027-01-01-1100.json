@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2027-01-01-1100/01.jpg",
+  "prompt": "a vast night festival of glowing paper lanterns strung over a wide old street, warm golden light, tiny distant figures seen from behind, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/02.jpg",
+  "prompt": "a wild summer storm sweeping across a wide meadow of tall grass, bright sunlight breaking through dark clouds, a few colourful wrapped sweets on a stone wall in the foreground, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/03.jpg",
+  "prompt": "two identical plain glass cups of clear drink side by side on a wooden table by a tall bright window, a wide green garden outside, no people, no labels, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/04.jpg",
+  "prompt": "an old stone observatory on a hilltop at dusk with many small warm lit windows, a vast clear sky with the first stars, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/05.jpg",
+  "prompt": "a calm wide lake reflecting a pastel sunrise, a small wooden pier and a single rowing boat on perfectly still water, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/06.jpg",
+  "prompt": "a quiet sunlit playroom with wooden toy blocks stacked neatly on the floor and a tall open window onto green trees, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/07.jpg",
+  "prompt": "a single paper-wrapped sweet resting on a large open book of blank pages on a wooden table, soft morning light from a window, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/08.jpg",
+  "prompt": "a giant antique magnifying glass standing upright in a wide golden wheat field at sunset, the field enlarged and bent inside its lens, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/09.jpg",
+  "prompt": "an old brass balance scale on a stone ledge above a vast misty valley at dawn, its two pans almost level, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1100/10.jpg",
+  "prompt": "a lone figure seen from behind standing on a grassy hill under a vast starry sky with the Milky Way, a small glowing lantern at his feet, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

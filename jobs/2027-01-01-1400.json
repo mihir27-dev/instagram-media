@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2027-01-01-1400/r01.jpg",
+  "prompt": "a grand old theatre stage with deep red curtains half open and one warm spotlight on two empty gilded picture frames standing on easels, empty seats in the foreground, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1400/r02.jpg",
+  "prompt": "a fan of blank playing cards with plain patterned backs spread on a green felt table under a warm hanging lamp, one card lifting into the air, no hands, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1400/r03.jpg",
+  "prompt": "a long hall of tall mirrors in an old palace, golden sunlight streaming through high windows, a lone figure seen from behind among many reflections, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1400/r04.jpg",
+  "prompt": "a path forking in two through a vast autumn forest into a sunlit clearing, a hooded traveller standing at the fork seen from behind, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-1400/r05.jpg",
+  "prompt": "a young man seen from behind standing on a rooftop at dawn above a huge city of domes and towers, bright sky and long golden light, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

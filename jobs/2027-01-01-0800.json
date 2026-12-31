@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2027-01-01-0800/r01.jpg",
+  "prompt": "a lone Roman courier on horseback riding along a long straight stone road toward a distant walled city at sunrise, vast golden sky, tiny figure seen from behind, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-0800/r02.jpg",
+  "prompt": "a rolled letter tied with cord and a red wax seal resting on a marble table in a Roman villa, open arches looking over a bright blue bay, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-0800/r03.jpg",
+  "prompt": "two travellers in cloaks seen from behind standing far apart on a vast cliff top above a misty valley at dawn, light breaking through clouds, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-0800/r04.jpg",
+  "prompt": "an old wooden gate standing open in a stone wall onto a wide sunlit courtyard garden with a fountain and cypress trees, warm welcoming light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-01-0800/r05.jpg",
+  "prompt": "two hooded figures seen from behind walking side by side along a long empty beach at sunset under a huge glowing sky, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
