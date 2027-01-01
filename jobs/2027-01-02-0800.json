@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2027-01-02-0800/r01.jpg",
+  "prompt": "a grand old lecture hall with tiered wooden benches under tall arched windows full of golden morning light, dust in the sunbeams, empty seats, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-0800/r02.jpg",
+  "prompt": "dozens of identical sealed paper envelopes laid in neat rows on a long wooden table in a sunlit library, tall bookshelves behind, no people, no writing, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-0800/r03.jpg",
+  "prompt": "a vast desert under a glowing night sky full of bright constellations and the Milky Way, a small old observatory dome on a dune, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-0800/r04.jpg",
+  "prompt": "a huge antique hand mirror standing upright on a wide salt flat at sunrise, reflecting the sky and clouds, long shadows, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-0800/r05.jpg",
+  "prompt": "a crowd of tiny distant figures seen from behind gathered in a wide city square at dusk under a huge orange sky, warm lanterns, no faces, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]

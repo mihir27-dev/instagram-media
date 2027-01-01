@@ -1,0 +1,82 @@
+[
+ {
+  "out": "bg/2027-01-02-1100/01.jpg",
+  "prompt": "the ruins of a vast ancient library open to a wide dawn sky, loose scrolls lifting on the wind and drifting over the broken columns, light breaking through clouds, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/02.jpg",
+  "prompt": "an ancient harbour on a Greek island at sunrise, wooden sailing ships at anchor, white stone walls and a lighthouse, gulls over calm blue water, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/03.jpg",
+  "prompt": "a single clay oil lamp glowing on a stone ledge in a dark ancient archive, empty shelves fading into shadow, one bright beam of moonlight from a high window, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/04.jpg",
+  "prompt": "a single wooden plank floating on a wide calm sea after a storm, golden light breaking through parting clouds, a distant ship on the horizon, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/05.jpg",
+  "prompt": "a Roman writing desk by an open window in a seaside villa at dusk, wax tablets and a stylus, the sea glowing orange beyond the arches, no people, no writing, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/06.jpg",
+  "prompt": "a long iron chain lying across worn stone steps that climb toward a bright open gateway full of morning light, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/07.jpg",
+  "prompt": "a lone hooded figure seen from behind sitting at ease on a high grassy cliff above the sea at sunset, a huge warm sky, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/08.jpg",
+  "prompt": "two lanterns glowing side by side on a stone bridge over a quiet river at twilight, their light mixing on the water, a town of warm windows beyond, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/09.jpg",
+  "prompt": "a wide ancient stone road stretching across green hills toward distant mountains under a vast bright sky, tiny travellers far along it seen from behind, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1100/10.jpg",
+  "prompt": "a weathered marble statue of a robed philosopher standing in a ruined colonnade, first light of dawn on its face, wildflowers growing between the stones, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 309,
+  "look": "night"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "out": "bg/2027-01-02-1400/r01.jpg",
+  "prompt": "a vast ancient Roman amphitheatre at dawn seen from high above, empty stone seats in golden light, a huge sky with drifting clouds, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1400/r02.jpg",
+  "prompt": "a stone stairway leading down into a shadowed arena tunnel on one side and a sunlit open road over green hills on the other, morning light, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1400/r03.jpg",
+  "prompt": "an old bronze merchant's balance scale on a marble counter in an empty Roman market at sunrise, coins on one pan, a single white feather on the other, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1400/r04.jpg",
+  "prompt": "a lone cloaked traveller seen from behind standing at a fork in a mountain path at sunrise, one path into mist, one toward a bright peak, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-02-1400/r05.jpg",
+  "prompt": "a weathered marble statue of a Roman senator in a toga with a single band of deep purple cloth draped over its shoulder, standing in a ruined forum at first light, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ }
+]
