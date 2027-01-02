@@ -1,50 +1,10 @@
 [
  {
-  "out": "bg/2027-01-03-2100/r01.jpg",
-  "prompt": "a grand old ballroom full of warm chandelier light and many small glowing paper lanterns floating near the ceiling, empty polished floor, tall windows to a starry night, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 300,
-  "look": "night"
- },
- {
-  "out": "bg/2027-01-03-2100/r02.jpg",
-  "prompt": "a vast night sky with hundreds of bright stars over a wide calm lake reflecting them, a small wooden pier, awe-inspiring scale, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 301,
-  "look": "night"
- },
- {
   "out": "bg/2027-01-03-2100/r03.jpg",
-  "prompt": "a crowd of tiny distant figures seen from behind gathered in a wide old city square at dusk under a huge glowing sky, strings of warm lights overhead, no faces, no text",
+  "prompt": "a wide old European city square at dusk seen from high above, a crowd of tiny distant figures scattered across the stones, strings of warm lights crossing overhead, a huge glowing orange sky, no faces, no text",
   "w": 1024,
   "h": 1024,
-  "seed": 302,
-  "look": "night"
- },
- {
-  "out": "bg/2027-01-03-2100/r04.jpg",
-  "prompt": "a single lit candle on a small round cake on a wooden table by a window at night, city lights far below, warm soft glow, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 303,
-  "look": "night"
- },
- {
-  "out": "bg/2027-01-03-2100/r05.jpg",
-  "prompt": "a huge web of glowing golden threads connecting many small points of light across a dark blue night sky above mountains, like constellations joined by lines, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 304,
-  "look": "night"
- },
- {
-  "out": "bg/2027-01-03-2100/r06.jpg",
-  "prompt": "many glowing sky lanterns rising together over a wide river at night, their light reflected on the water, a distant bridge, no people, no text",
-  "w": 1024,
-  "h": 1024,
-  "seed": 305,
+  "seed": 977,
   "look": "night"
  }
 ]
