@@ -1,0 +1,74 @@
+[
+ {
+  "out": "bg/2027-01-03-1100/01.jpg",
+  "prompt": "a lone climber standing on a high mountain ridge above a sea of clouds at sunrise, looking toward a distant summit, seen from behind, vast bright sky, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/02.jpg",
+  "prompt": "two small figures on opposite edges of a wide canyon at dusk, a thin rope bridge between them, warm orange light, seen from far away, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/03.jpg",
+  "prompt": "a vast ancient library hall with towering wooden shelves and a single shaft of golden light falling across the floor, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/04.jpg",
+  "prompt": "an empty old music room at twilight, a gramophone with a brass horn on a wooden table beside a tall window, warm lamp light, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/05.jpg",
+  "prompt": "thick fog rolling over a quiet harbour at dawn, the beam of a lighthouse cutting through the grey, small boats as dim shapes, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/06.jpg",
+  "prompt": "a white lighthouse on a rocky coast in clear golden morning light, calm blue sea, gulls in a wide bright sky, no people, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 305,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/07.jpg",
+  "prompt": "a lone hooded figure walking a misty mountain path with a lantern at first light, the trail climbing toward a bright pass, seen from behind, no face, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 306,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/08.jpg",
+  "prompt": "an old stone staircase climbing a sunlit cliff above the sea, two figures seen from behind walking up side by side toward a bright sky, no faces, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 307,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-1100/09.jpg",
+  "prompt": "a wide green valley at sunrise with a winding river and a small stone bridge, tiny travellers crossing it far away, light breaking through clouds, no text",
+  "w": 1080,
+  "h": 1350,
+  "seed": 308,
+  "look": "night"
+ }
+]

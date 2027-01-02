@@ -1,0 +1,50 @@
+[
+ {
+  "out": "bg/2027-01-03-0800/r01.jpg",
+  "prompt": "an old Roman country villa with weathered stone walls and terracotta roofs on a green hillside at golden sunrise, tall bare plane trees beside it, wide bright sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 300,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-0800/r02.jpg",
+  "prompt": "a row of huge ancient plane trees with gnarled pale trunks and bare branches against a glowing dawn sky, first light on the bark, a gravel path between them, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 301,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-0800/r03.jpg",
+  "prompt": "an old arched wooden doorway of a Roman villa in warm morning light, ivy on the stone, a small clay lamp on the step, the door half open onto a sunlit courtyard, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 302,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-0800/r04.jpg",
+  "prompt": "a long ancient stone road crossing wide green hills toward distant mountains, the sun rising over the horizon, a lone walker far along it seen from behind, no face, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 303,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-0800/r05.jpg",
+  "prompt": "sunrise breaking over a calm sea seen from a Roman terrace with stone columns, rays of light through parting clouds, a vast bright sky, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 304,
+  "look": "night"
+ },
+ {
+  "out": "bg/2027-01-03-0800/r06.jpg",
+  "prompt": "a single enormous old plane tree with a broad canopy of fresh green leaves on a hilltop, golden evening light, wide valley below, no people, no text",
+  "w": 1024,
+  "h": 1024,
+  "seed": 305,
+  "look": "night"
+ }
+]
